@@ -1,0 +1,239 @@
+participant_id,trial_index,task,condition,trial_type,rt,response,time_elapsed,stimulus,plugin_version,experiment_id,prime,sheet,consented,view_history,set_number,words,declined,sentence,onset_time,submit_time,rows_shown,own_row,interesting,enjoyable,sheet_comment,essay_chars
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,0,consent,3,html-button-response,13995,0,14016,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,galinsky2008-pilot-b,none,feedback,true,,,,,,,,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,1,welcome,3,instructions,3354,,17373,,2.1.0,galinsky2008-pilot-b,none,feedback,,"[{""page_index"":0,""viewing_time"":3354}]",,,,,,,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,3,instructions,3,instructions,24079,,41454,,2.1.0,galinsky2008-pilot-b,none,feedback,,"[{""page_index"":0,""viewing_time"":24079}]",,,,,,,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,4,sentence_formation,3,survey-html-form,38156,"{""sentence"":""The yellow dog barked loudly""}",79637,,2.1.0,galinsky2008-pilot-b,none,feedback,,,1,dog the barked loudly yellow,false,The yellow dog barked loudly,2026-10-26T00:40:27.529Z,2026-10-26T00:41:05.691Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,5,sentence_formation,3,survey-html-form,22628,"{""sentence"":""She bought fresh bread Monday""}",102278,,2.1.0,galinsky2008-pilot-b,none,feedback,,,2,she bread bought fresh Monday,false,She bought fresh bread Monday,2026-10-26T00:41:05.698Z,2026-10-26T00:41:28.332Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,6,sentence_formation,3,survey-html-form,33351,"{""sentence"":""The soft rain falls heavilky""}",135638,,2.1.0,galinsky2008-pilot-b,none,feedback,,,3,rain falls the heavily soft,false,The soft rain falls heavilky,2026-10-26T00:41:28.334Z,2026-10-26T00:42:01.692Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,7,sentence_formation,3,survey-html-form,30017,"{""sentence"":""He drinks hot green coffee""}",165667,,2.1.0,galinsky2008-pilot-b,none,feedback,,,4,he coffee drinks hot green,false,He drinks hot green coffee,2026-10-26T00:42:01.694Z,2026-10-26T00:42:31.721Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,8,sentence_formation,3,survey-html-form,19752,"{""sentence"":""The tall children played outside""}",185426,,2.1.0,galinsky2008-pilot-b,none,feedback,,,5,children the played outside tall,false,The tall children played outside,2026-10-26T00:42:31.723Z,2026-10-26T00:42:51.480Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,9,sentence_formation,3,survey-html-form,34462,"{""sentence"":""The window was open wide""}",219899,,2.1.0,galinsky2008-pilot-b,none,feedback,,,6,window open the was wide,false,The window was open wide,2026-10-26T00:42:51.482Z,2026-10-26T00:43:25.953Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,10,sentence_formation,3,survey-html-form,52961,"{""sentence"":""We ate dinner early lamp""}",272869,,2.1.0,galinsky2008-pilot-b,none,feedback,,,7,we dinner early ate lamp,false,We ate dinner early lamp,2026-10-26T00:43:25.956Z,2026-10-26T00:44:18.923Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,11,sentence_formation,3,survey-html-form,17335,"{""sentence"":""The birds sing every morning""}",290213,,2.1.0,galinsky2008-pilot-b,none,feedback,,,8,birds sing every morning the,false,The birds sing every morning,2026-10-26T00:44:18.925Z,2026-10-26T00:44:36.267Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,12,sentence_formation,3,survey-html-form,33486,"{""sentence"":""The stone train arrived late""}",323712,,2.1.0,galinsky2008-pilot-b,none,feedback,,,9,train the arrived late stone,false,The stone train arrived late,2026-10-26T00:44:36.271Z,2026-10-26T00:45:09.766Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,13,sentence_formation,3,survey-html-form,41971,"{""sentence"":""I wrote a letter paper""}",365689,,2.1.0,galinsky2008-pilot-b,none,feedback,,,10,I a letter wrote paper,false,I wrote a letter paper,2026-10-26T00:45:09.769Z,2026-10-26T00:45:51.744Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,14,sentence_formation,3,survey-html-form,21142,"{""sentence"":""The green garden grows slowly""}",386841,,2.1.0,galinsky2008-pilot-b,none,feedback,,,11,garden the green grows slowly,false,The green garden grows slowly,2026-10-26T00:45:51.746Z,2026-10-26T00:46:12.895Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,15,sentence_formation,3,survey-html-form,21144,"{""sentence"":""The river flows toward south""}",407993,,2.1.0,galinsky2008-pilot-b,none,feedback,,,12,river flows the south toward,false,The river flows toward south,2026-10-26T00:46:12.896Z,2026-10-26T00:46:34.047Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,16,sentence_formation,3,survey-html-form,16940,"{""sentence"":""He bought new red shoes""}",424941,,2.1.0,galinsky2008-pilot-b,none,feedback,,,13,he shoes new bought red,false,He bought new red shoes,2026-10-26T00:46:34.049Z,2026-10-26T00:46:50.995Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,17,sentence_formation,3,survey-html-form,39264,"{""sentence"":""The table lamp is bright""}",464211,,2.1.0,galinsky2008-pilot-b,none,feedback,,,14,lamp the bright is table,false,The table lamp is bright,2026-10-26T00:46:50.996Z,2026-10-26T00:47:30.265Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,18,sentence_formation,3,survey-html-form,56373,"{""sentence"":""They walked the home carefully""}",520595,,2.1.0,galinsky2008-pilot-b,none,feedback,,,15,they walked home the carefully,false,They walked the home carefully,2026-10-26T00:47:30.269Z,2026-10-26T00:48:26.649Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,19,sentence_formation,3,survey-html-form,31717,"{""sentence"":""The hot soup is cold""}",552319,,2.1.0,galinsky2008-pilot-b,none,feedback,,,16,soup is the hot cold,false,The hot soup is cold,2026-10-26T00:48:26.651Z,2026-10-26T00:48:58.373Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,20,sentence_formation,3,survey-html-form,26376,"{""sentence"":""She is very quietly tall""}",578706,,2.1.0,galinsky2008-pilot-b,none,feedback,,,17,she tall is very quietly,false,She is very quietly tall,2026-10-26T00:48:58.376Z,2026-10-26T00:49:24.760Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,21,sentence_formation,3,survey-html-form,41790,"{""sentence"":""The baker bakes fresh bread""}",620506,,2.1.0,galinsky2008-pilot-b,none,feedback,,,18,baker the bread bakes fresh,false,The baker bakes fresh bread,2026-10-26T00:49:24.762Z,2026-10-26T00:50:06.560Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,22,sentence_formation,3,survey-html-form,41694,"{""sentence"":""The snow covered wide hills""}",662213,,2.1.0,galinsky2008-pilot-b,none,feedback,,,19,snow covered the hills wide,false,The snow covered wide hills,2026-10-26T00:50:06.563Z,2026-10-26T00:50:48.267Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,23,sentence_formation,3,survey-html-form,25131,"{""sentence"":""The wall clock ticks loudly""}",687354,,2.1.0,galinsky2008-pilot-b,none,feedback,,,20,clock the ticks loudly wall,false,The wall clock ticks loudly,2026-10-26T00:50:48.269Z,2026-10-26T00:51:13.408Z,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,24,evaluation_sheet,3,survey-html-form,55277,"{""interesting"":""10"",""enjoyable"":""11"",""comments"":""Fun and engaging ""}",742662,,2.1.0,galinsky2008-pilot-b,none,feedback,,,,,,,,,10,29,10,11,Fun and engaging ,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,25,suspicion,3,survey,24027,"{""suspicion_purpose"":""The study was fun and engaging."",""suspicion_strange"":""No""}",766802,,4.0.0,galinsky2008-pilot-b,none,feedback,,,,,,,,,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,26,demographics,3,survey,6373,"{""age"":58,""gender"":""Man"",""native_english"":true}",773214,,4.0.0,galinsky2008-pilot-b,none,feedback,,,,,,,,,,,,,,
+AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6,27,debrief,3,html-button-response,5470,0,778694,"
+      <div class=""debrief"">
+        <h2>Thank you for your contribution to science!</h2>
+        <p>Previous research suggests that power has an effect on our relationships with other
+        people, including abstract concepts like conformity and creativity. We are interested in how
+        having power affects the way you respond to others’ diverging thoughts and opinions.</p>
+        <p>Today you completed a task that asked you to create short sentences out of a small selection of words. You then saw a sheet that showed you what fellow participants thought of the task. However you were given some incomplete information - we are not collecting pilot data for a psycholinguistic decision-making task. The opinions you saw were created for this study and did not come from fellow participants. This allowed us to examine how you responded to differing opinions under controlled conditions. We did not reveal the study’s true purpose
+        beforehand because knowing what we were investigating could have influenced your responses.</p>
+        <p>You will be paid at a rate of $8 per hour for your participation in this study, and you
+        will receive your payment within a week of completing the study. If you have any further
+        questions about this study, please contact
+        <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.</p>
+        <p>Thanks again for your participation!</p>
+        <p class=""debrief-finish"">Press the button to save your responses and finish.</p>
+      </div>",2.1.0,galinsky2008-pilot-b,none,feedback,,,,,,,,,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,0,consent,2,html-button-response,2567,0,2581,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,galinsky2008-pilot-b,low_power,feedback,true,,,,,,,,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,1,welcome,2,instructions,54574,,57158,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,"[{""page_index"":0,""viewing_time"":54574}]",,,,,,,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,2,power_prime,2,survey,52880,"{""essay_declined"":null}",110109,,4.0.0,galinsky2008-pilot-b,low_power,feedback,,,,,false,,,,,,,,,228
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,3,instructions,2,instructions,5453,,115564,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,"[{""page_index"":0,""viewing_time"":5453}]",,,,,,,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,4,sentence_formation,2,survey-html-form,13271,"{""sentence"":""the yellow dog barked loudly.""}",128880,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,1,dog the barked loudly yellow,false,the yellow dog barked loudly.,2026-10-26T00:44:59.912Z,2026-10-26T00:45:13.184Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,5,sentence_formation,2,survey-html-form,6834,"{""sentence"":""she bought fresh bread monday""}",135720,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,2,she bread bought fresh Monday,false,she bought fresh bread monday,2026-10-26T00:45:13.188Z,2026-10-26T00:45:20.024Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,6,sentence_formation,2,survey-html-form,7320,"{""sentence"":""the soft rain falls heavily""}",143047,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,3,rain falls the heavily soft,false,the soft rain falls heavily,2026-10-26T00:45:20.030Z,2026-10-26T00:45:27.351Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,7,sentence_formation,2,survey-html-form,18055,"{""sentence"":""he drinks hot green coffee""}",161107,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,4,he coffee drinks hot green,false,he drinks hot green coffee,2026-10-26T00:45:27.354Z,2026-10-26T00:45:45.411Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,8,sentence_formation,2,survey-html-form,6952,"{""sentence"":""the tall children played outside""}",168063,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,5,children the played outside tall,false,the tall children played outside,2026-10-26T00:45:45.414Z,2026-10-26T00:45:52.367Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,9,sentence_formation,2,survey-html-form,4497,"{""sentence"":""the window was wide open""}",172565,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,6,window open the was wide,false,the window was wide open,2026-10-26T00:45:52.372Z,2026-10-26T00:45:56.869Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,10,sentence_formation,2,survey-html-form,8592,"{""sentence"":""we ate dinner early""}",181163,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,7,we dinner early ate lamp,false,we ate dinner early,2026-10-26T00:45:56.874Z,2026-10-26T00:46:05.467Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,11,sentence_formation,2,survey-html-form,5823,"{""sentence"":""the birds sing every morning""}",186990,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,8,birds sing every morning the,false,the birds sing every morning,2026-10-26T00:46:05.470Z,2026-10-26T00:46:11.294Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,12,sentence_formation,2,survey-html-form,8304,"{""sentence"":""the stone train arrived late""}",195299,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,9,train the arrived late stone,false,the stone train arrived late,2026-10-26T00:46:11.298Z,2026-10-26T00:46:19.603Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,13,sentence_formation,2,survey-html-form,5471,"{""sentence"":""I wrote a paper""}",200774,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,10,I a letter wrote paper,false,I wrote a paper,2026-10-26T00:46:19.607Z,2026-10-26T00:46:25.078Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,14,sentence_formation,2,survey-html-form,6520,"{""sentence"":""the green garden grows slowly""}",207298,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,11,garden the green grows slowly,false,the green garden grows slowly,2026-10-26T00:46:25.081Z,2026-10-26T00:46:31.602Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,15,sentence_formation,2,survey-html-form,14774,"{""sentence"":""the river flows south""}",222076,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,12,river flows the south toward,false,the river flows south,2026-10-26T00:46:31.605Z,2026-10-26T00:46:46.380Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,16,sentence_formation,2,survey-html-form,5057,"{""sentence"":""he bought new red shoes""}",227137,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,13,he shoes new bought red,false,he bought new red shoes,2026-10-26T00:46:46.383Z,2026-10-26T00:46:51.441Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,17,sentence_formation,2,survey-html-form,11037,"{""sentence"":""the table lamp is bright""}",238177,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,14,lamp the bright is table,false,the table lamp is bright,2026-10-26T00:46:51.444Z,2026-10-26T00:47:02.482Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,18,sentence_formation,2,survey-html-form,13828,"{""sentence"":""they walked home carefully""}",252010,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,15,they walked home the carefully,false,they walked home carefully,2026-10-26T00:47:02.485Z,2026-10-26T00:47:16.314Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,19,sentence_formation,2,survey-html-form,11321,"{""sentence"":""the soup is hot""}",263335,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,16,soup is the hot cold,false,the soup is hot,2026-10-26T00:47:16.317Z,2026-10-26T00:47:27.639Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,20,sentence_formation,2,survey-html-form,3658,"{""sentence"":""she is very tall""}",266996,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,17,she tall is very quietly,false,she is very tall,2026-10-26T00:47:27.641Z,2026-10-26T00:47:31.300Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,21,sentence_formation,2,survey-html-form,6176,"{""sentence"":""the baker bakes fresh bread""}",273177,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,18,baker the bread bakes fresh,false,the baker bakes fresh bread,2026-10-26T00:47:31.304Z,2026-10-26T00:47:37.481Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,22,sentence_formation,2,survey-html-form,8247,"{""sentence"":""the snow covered the wide hills""}",281428,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,19,snow covered the hills wide,false,the snow covered the wide hills,2026-10-26T00:47:37.484Z,2026-10-26T00:47:45.732Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,23,sentence_formation,2,survey-html-form,6589,"{""sentence"":""the wall clock ticks loudly""}",288022,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,20,clock the ticks loudly wall,false,the wall clock ticks loudly,2026-10-26T00:47:45.736Z,2026-10-26T00:47:52.326Z,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,24,evaluation_sheet,2,survey-html-form,46524,"{""interesting"":""11"",""enjoyable"":""11"",""comments"":""Really fun! I enjoyed more than other experiments.""}",334580,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,,,,,,,,10,29,11,11,Really fun! I enjoyed more than other experiments.,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,25,suspicion,2,survey,28335,"{""suspicion_purpose"":""Seeing how people decipher and interpret language."",""suspicion_strange"":""No. Everything seemed alright to me.""}",362948,,4.0.0,galinsky2008-pilot-b,low_power,feedback,,,,,,,,,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,26,demographics,2,survey,8999,"{""age"":24,""gender"":""other"",""gender-Comment"":""genderfluid"",""native_english"":true}",372000,,4.0.0,galinsky2008-pilot-b,low_power,feedback,,,,,,,,,,,,,,
+TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef,27,debrief,2,html-button-response,1947,0,373948,"
+      <div class=""debrief"">
+        <h2>Thank you for your contribution to science!</h2>
+        <p>Previous research suggests that power has an effect on our relationships with other
+        people, including abstract concepts like conformity and creativity. We are interested in how
+        having power affects the way you respond to others’ diverging thoughts and opinions.</p>
+        <p>At the start of the study, you were asked to describe a time when someone else had power over you. This was to bring the experience of lacking power to mind before the sentence task. Today you completed a task that asked you to create short sentences out of a small selection of words. You then saw a sheet that showed you what fellow participants thought of the task. However you were given some incomplete information - we are not collecting pilot data for a psycholinguistic decision-making task. The opinions you saw were created for this study and did not come from fellow participants. This allowed us to examine how you responded to differing opinions under controlled conditions. We did not reveal the study’s true purpose
+        beforehand because knowing what we were investigating could have influenced your responses.</p>
+        <p>You will be paid at a rate of $8 per hour for your participation in this study, and you
+        will receive your payment within a week of completing the study. If you have any further
+        questions about this study, please contact
+        <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.</p>
+        <p>Thanks again for your participation!</p>
+        <p class=""debrief-finish"">Press the button to save your responses and finish.</p>
+      </div>",2.1.0,galinsky2008-pilot-b,low_power,feedback,,,,,,,,,,,,,,
+cjADfLNyGYQhblTgkMb6NHTYUdi1-497d5b38,0,consent,2,html-button-response,1204,0,1219,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,galinsky2008-pilot-b,low_power,feedback,true,,,,,,,,,,,,,
+cjADfLNyGYQhblTgkMb6NHTYUdi1-497d5b38,1,welcome,2,instructions,2609,,3830,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,"[{""page_index"":0,""viewing_time"":2609}]",,,,,,,,,,,,
+cjADfLNyGYQhblTgkMb6NHTYUdi1-497d5b38,2,power_prime,2,survey,6722,"{""essay_declined"":true}",10624,,4.0.0,galinsky2008-pilot-b,low_power,feedback,,,,,true,,,,,,,,,0
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,0,consent,1,html-button-response,1103,0,1122,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,galinsky2008-pilot-b,high_power,feedback,true,,,,,,,,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,1,welcome,1,instructions,1726,,2850,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,"[{""page_index"":0,""viewing_time"":1725}]",,,,,,,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,2,power_prime,1,survey,152335,"{""essay_declined"":null}",155235,,4.0.0,galinsky2008-pilot-b,high_power,feedback,,,,,false,,,,,,,,,500
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,3,instructions,1,instructions,5679,,160916,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,"[{""page_index"":0,""viewing_time"":5679}]",,,,,,,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,4,sentence_formation,1,survey-html-form,19660,"{""sentence"":""The yellow dog barked loudly in the park.""}",180589,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,1,dog the barked loudly yellow,false,The yellow dog barked loudly in the park.,2026-10-26T00:42:42.090Z,2026-10-26T00:43:01.748Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,5,sentence_formation,1,survey-html-form,26729,"{""sentence"":""She bought fresh bread on Monday so she wouldn't need to go to the store again.""}",207325,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,2,she bread bought fresh Monday,false,She bought fresh bread on Monday so she wouldn't need to go to the store again.,2026-10-26T00:43:01.754Z,2026-10-26T00:43:28.484Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,6,sentence_formation,1,survey-html-form,45461,"{""sentence"":""The soft rain on the metal rooftop heavily impacted the sound in the house""}",252791,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,3,rain falls the heavily soft,false,The soft rain on the metal rooftop heavily impacted the sound in the house,2026-10-26T00:43:28.491Z,2026-10-26T00:44:13.951Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,7,sentence_formation,1,survey-html-form,25554,"{""sentence"":""He drinks hot coffee sitting on the green grass.""}",278351,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,4,he coffee drinks hot green,false,He drinks hot coffee sitting on the green grass.,2026-10-26T00:44:13.954Z,2026-10-26T00:44:39.510Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,8,sentence_formation,1,survey-html-form,17184,"{""sentence"":""The children played outside in the tall grass""}",295540,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,5,children the played outside tall,false,The children played outside in the tall grass,2026-10-26T00:44:39.513Z,2026-10-26T00:44:56.699Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,9,sentence_formation,1,survey-html-form,28220,"{""sentence"":""The window was open""}",323760,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,6,window open the was wide,false,The window was open,2026-10-26T00:44:56.702Z,2026-10-26T00:45:24.919Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,10,sentence_formation,1,survey-html-form,9587,"{""sentence"":""We ate dinner early.""}",333355,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,7,we dinner early ate lamp,false,We ate dinner early.,2026-10-26T00:45:24.927Z,2026-10-26T00:45:34.515Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,11,sentence_formation,1,survey-html-form,39615,"{""sentence"":""The birds sing in the morning.""}",372972,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,8,birds sing every morning the,false,The birds sing in the morning.,2026-10-26T00:45:34.518Z,2026-10-26T00:46:14.131Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,12,sentence_formation,1,survey-html-form,7367,"{""sentence"":""The train arrived late.""}",380345,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,9,train the arrived late stone,false,The train arrived late.,2026-10-26T00:46:14.137Z,2026-10-26T00:46:21.505Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,13,sentence_formation,1,survey-html-form,5473,"{""sentence"":""I wrote a letter.""}",385823,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,10,I a letter wrote paper,false,I wrote a letter.,2026-10-26T00:46:21.509Z,2026-10-26T00:46:26.982Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,14,sentence_formation,1,survey-html-form,12967,"{""sentence"":""The green garden grows.""}",398794,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,11,garden the green grows slowly,false,The green garden grows.,2026-10-26T00:46:26.985Z,2026-10-26T00:46:39.953Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,15,sentence_formation,1,survey-html-form,9755,"{""sentence"":""The river flows south""}",408553,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,12,river flows the south toward,false,The river flows south,2026-10-26T00:46:39.956Z,2026-10-26T00:46:49.713Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,16,sentence_formation,1,survey-html-form,7423,"{""sentence"":""He bought new shoes""}",415983,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,13,he shoes new bought red,false,He bought new shoes,2026-10-26T00:46:49.718Z,2026-10-26T00:46:57.142Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,17,sentence_formation,1,survey-html-form,7592,"{""sentence"":""The lamp is bright""}",423575,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,14,lamp the bright is table,false,The lamp is bright,2026-10-26T00:46:57.145Z,2026-10-26T00:47:04.734Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,18,sentence_formation,1,survey-html-form,8707,"{""sentence"":""They walked home carefully""}",432289,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,15,they walked home the carefully,false,They walked home carefully,2026-10-26T00:47:04.740Z,2026-10-26T00:47:13.448Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,19,sentence_formation,1,survey-html-form,4688,"{""sentence"":""The soup is hot""}",436981,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,16,soup is the hot cold,false,The soup is hot,2026-10-26T00:47:13.452Z,2026-10-26T00:47:18.140Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,20,sentence_formation,1,survey-html-form,5447,"{""sentence"":""She is very tall""}",442435,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,17,she tall is very quietly,false,She is very tall,2026-10-26T00:47:18.147Z,2026-10-26T00:47:23.594Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,21,sentence_formation,1,survey-html-form,18964,"{""sentence"":""The baker bakes bread""}",461405,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,18,baker the bread bakes fresh,false,The baker bakes bread,2026-10-26T00:47:23.599Z,2026-10-26T00:47:42.564Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,22,sentence_formation,1,survey-html-form,7428,"{""sentence"":""Snow covered the hills""}",468837,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,19,snow covered the hills wide,false,Snow covered the hills,2026-10-26T00:47:42.568Z,2026-10-26T00:47:49.996Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,23,sentence_formation,1,survey-html-form,7923,"{""sentence"":""The clock ticks loudly""}",476763,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,20,clock the ticks loudly wall,false,The clock ticks loudly,2026-10-26T00:47:49.999Z,2026-10-26T00:47:57.923Z,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,24,evaluation_sheet,1,survey-html-form,47280,"{""interesting"":""11"",""enjoyable"":""11"",""comments"":""Very fun and enjoyable""}",524048,,2.1.0,galinsky2008-pilot-b,high_power,feedback,,,,,,,,,10,29,11,11,Very fun and enjoyable,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,25,suspicion,1,survey,14496,"{""suspicion_purpose"":""Following directions"",""suspicion_strange"":""no""}",538579,,4.0.0,galinsky2008-pilot-b,high_power,feedback,,,,,,,,,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,26,demographics,1,survey,8756,"{""age"":56,""gender"":""Woman"",""native_english"":true}",547363,,4.0.0,galinsky2008-pilot-b,high_power,feedback,,,,,,,,,,,,,,
+e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8,27,debrief,1,html-button-response,24229,0,571595,"
+      <div class=""debrief"">
+        <h2>Thank you for your contribution to science!</h2>
+        <p>Previous research suggests that power has an effect on our relationships with other
+        people, including abstract concepts like conformity and creativity. We are interested in how
+        having power affects the way you respond to others’ diverging thoughts and opinions.</p>
+        <p>At the start of the study, you were asked to describe a time when you had power over someone else. This was to bring the experience of having power to mind before the sentence task. Today you completed a task that asked you to create short sentences out of a small selection of words. You then saw a sheet that showed you what fellow participants thought of the task. However you were given some incomplete information - we are not collecting pilot data for a psycholinguistic decision-making task. The opinions you saw were created for this study and did not come from fellow participants. This allowed us to examine how you responded to differing opinions under controlled conditions. We did not reveal the study’s true purpose
+        beforehand because knowing what we were investigating could have influenced your responses.</p>
+        <p>You will be paid at a rate of $8 per hour for your participation in this study, and you
+        will receive your payment within a week of completing the study. If you have any further
+        questions about this study, please contact
+        <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.</p>
+        <p>Thanks again for your participation!</p>
+        <p class=""debrief-finish"">Press the button to save your responses and finish.</p>
+      </div>",2.1.0,galinsky2008-pilot-b,high_power,feedback,,,,,,,,,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,0,consent,3,html-button-response,4388,0,4395,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,galinsky2008-pilot-b,none,feedback,true,,,,,,,,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,1,welcome,3,instructions,3710,,8107,,2.1.0,galinsky2008-pilot-b,none,feedback,,"[{""page_index"":0,""viewing_time"":3710}]",,,,,,,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,3,instructions,3,instructions,21419,,29528,,2.1.0,galinsky2008-pilot-b,none,feedback,,"[{""page_index"":0,""viewing_time"":21419}]",,,,,,,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,4,sentence_formation,3,survey-html-form,55876,"{""sentence"":""The dog barked loudly""}",85409,,2.1.0,galinsky2008-pilot-b,none,feedback,,,1,dog the barked loudly yellow,false,The dog barked loudly,2026-10-26T00:40:22.418Z,2026-10-26T00:41:18.295Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,5,sentence_formation,3,survey-html-form,8383,"{""sentence"":""She bought fresh bread""}",93794,,2.1.0,galinsky2008-pilot-b,none,feedback,,,2,she bread bought fresh Monday,false,She bought fresh bread,2026-10-26T00:41:18.296Z,2026-10-26T00:41:26.680Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,6,sentence_formation,3,survey-html-form,8173,"{""sentence"":""The rain falls heavily""}",101969,,2.1.0,galinsky2008-pilot-b,none,feedback,,,3,rain falls the heavily soft,false,The rain falls heavily,2026-10-26T00:41:26.682Z,2026-10-26T00:41:34.855Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,7,sentence_formation,3,survey-html-form,8526,"{""sentence"":""He drinks hot coffee""}",110498,,2.1.0,galinsky2008-pilot-b,none,feedback,,,4,he coffee drinks hot green,false,He drinks hot coffee,2026-10-26T00:41:34.857Z,2026-10-26T00:41:43.384Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,8,sentence_formation,3,survey-html-form,7874,"{""sentence"":""The children played outside""}",118374,,2.1.0,galinsky2008-pilot-b,none,feedback,,,5,children the played outside tall,false,The children played outside,2026-10-26T00:41:43.385Z,2026-10-26T00:41:51.260Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,9,sentence_formation,3,survey-html-form,10976,"{""sentence"":""The window  was open ""}",129352,,2.1.0,galinsky2008-pilot-b,none,feedback,,,6,window open the was wide,false,The window  was open ,2026-10-26T00:41:51.261Z,2026-10-26T00:42:02.238Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,10,sentence_formation,3,survey-html-form,7079,"{""sentence"":""We ate early dinner""}",136433,,2.1.0,galinsky2008-pilot-b,none,feedback,,,7,we dinner early ate lamp,false,We ate early dinner,2026-10-26T00:42:02.240Z,2026-10-26T00:42:09.320Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,11,sentence_formation,3,survey-html-form,28564,"{""sentence"":""Birds sing every morning""}",165000,,2.1.0,galinsky2008-pilot-b,none,feedback,,,8,birds sing every morning the,false,Birds sing every morning,2026-10-26T00:42:09.321Z,2026-10-26T00:42:37.886Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,12,sentence_formation,3,survey-html-form,6283,"{""sentence"":""The train arrived late""}",171285,,2.1.0,galinsky2008-pilot-b,none,feedback,,,9,train the arrived late stone,false,The train arrived late,2026-10-26T00:42:37.888Z,2026-10-26T00:42:44.171Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,13,sentence_formation,3,survey-html-form,12303,"{""sentence"":""I wrote a letter""}",183590,,2.1.0,galinsky2008-pilot-b,none,feedback,,,10,I a letter wrote paper,false,I wrote a letter,2026-10-26T00:42:44.173Z,2026-10-26T00:42:56.476Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,14,sentence_formation,3,survey-html-form,12339,"{""sentence"":""the garden grows sloly""}",195932,,2.1.0,galinsky2008-pilot-b,none,feedback,,,11,garden the green grows slowly,false,the garden grows sloly,2026-10-26T00:42:56.478Z,2026-10-26T00:43:08.818Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,15,sentence_formation,3,survey-html-form,8052,"{""sentence"":""the river flows south""}",203986,,2.1.0,galinsky2008-pilot-b,none,feedback,,,12,river flows the south toward,false,the river flows south,2026-10-26T00:43:08.820Z,2026-10-26T00:43:16.872Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,16,sentence_formation,3,survey-html-form,12599,"{""sentence"":""he bought red shoes""}",216576,,2.1.0,galinsky2008-pilot-b,none,feedback,,,13,he shoes new bought red,false,he bought red shoes,2026-10-26T00:43:16.873Z,2026-10-26T00:43:29.462Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,17,sentence_formation,3,survey-html-form,6388,"{""sentence"":""the lamp is bright""}",222957,,2.1.0,galinsky2008-pilot-b,none,feedback,,,14,lamp the bright is table,false,the lamp is bright,2026-10-26T00:43:29.464Z,2026-10-26T00:43:35.843Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,18,sentence_formation,3,survey-html-form,12778,"{""sentence"":""they walked home carefully""}",235726,,2.1.0,galinsky2008-pilot-b,none,feedback,,,15,they walked home the carefully,false,they walked home carefully,2026-10-26T00:43:35.844Z,2026-10-26T00:43:48.613Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,19,sentence_formation,3,survey-html-form,9808,"{""sentence"":""the soup is cold""}",245533,,2.1.0,galinsky2008-pilot-b,none,feedback,,,16,soup is the hot cold,false,the soup is cold,2026-10-26T00:43:48.614Z,2026-10-26T00:43:58.419Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,20,sentence_formation,3,survey-html-form,5114,"{""sentence"":""she is very tall""}",250648,,2.1.0,galinsky2008-pilot-b,none,feedback,,,17,she tall is very quietly,false,she is very tall,2026-10-26T00:43:58.421Z,2026-10-26T00:44:03.534Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,21,sentence_formation,3,survey-html-form,6013,"{""sentence"":""the baker bakes bread""}",256662,,2.1.0,galinsky2008-pilot-b,none,feedback,,,18,baker the bread bakes fresh,false,the baker bakes bread,2026-10-26T00:44:03.536Z,2026-10-26T00:44:09.548Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,22,sentence_formation,3,survey-html-form,16960,"{""sentence"":""snow covered the hills""}",273623,,2.1.0,galinsky2008-pilot-b,none,feedback,,,19,snow covered the hills wide,false,snow covered the hills,2026-10-26T00:44:09.550Z,2026-10-26T00:44:26.509Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,23,sentence_formation,3,survey-html-form,8881,"{""sentence"":""The clock ticks loudly ""}",282506,,2.1.0,galinsky2008-pilot-b,none,feedback,,,20,clock the ticks loudly wall,false,The clock ticks loudly ,2026-10-26T00:44:26.511Z,2026-10-26T00:44:35.392Z,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,24,evaluation_sheet,3,survey-html-form,49603,"{""interesting"":""10"",""enjoyable"":""10"",""comments"":""fun and engaging""}",332109,,2.1.0,galinsky2008-pilot-b,none,feedback,,,,,,,,,10,29,10,10,fun and engaging,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,25,suspicion,3,survey,50091,"{""suspicion_purpose"":""study of how people come up with sentences with random words."",""suspicion_strange"":""no, it was easy and fun. nothing unusual. ""}",382225,,4.0.0,galinsky2008-pilot-b,none,feedback,,,,,,,,,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,26,demographics,3,survey,6788,"{""age"":47,""gender"":""Man"",""native_english"":false}",389031,,4.0.0,galinsky2008-pilot-b,none,feedback,,,,,,,,,,,,,,
+fokEzVFs9SXeEllgunzabScwZAq1-c09681a6,27,debrief,3,html-button-response,1672,0,390704,"
+      <div class=""debrief"">
+        <h2>Thank you for your contribution to science!</h2>
+        <p>Previous research suggests that power has an effect on our relationships with other
+        people, including abstract concepts like conformity and creativity. We are interested in how
+        having power affects the way you respond to others’ diverging thoughts and opinions.</p>
+        <p>Today you completed a task that asked you to create short sentences out of a small selection of words. You then saw a sheet that showed you what fellow participants thought of the task. However you were given some incomplete information - we are not collecting pilot data for a psycholinguistic decision-making task. The opinions you saw were created for this study and did not come from fellow participants. This allowed us to examine how you responded to differing opinions under controlled conditions. We did not reveal the study’s true purpose
+        beforehand because knowing what we were investigating could have influenced your responses.</p>
+        <p>You will be paid at a rate of $8 per hour for your participation in this study, and you
+        will receive your payment within a week of completing the study. If you have any further
+        questions about this study, please contact
+        <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.</p>
+        <p>Thanks again for your participation!</p>
+        <p class=""debrief-finish"">Press the button to save your responses and finish.</p>
+      </div>",2.1.0,galinsky2008-pilot-b,none,feedback,,,,,,,,,,,,,,
+z4u4vKCKQkPyz5zG1mR1V9icrk82-86732787,0,consent,2,html-button-response,7364,0,7375,"
+      <div class=""consent"">
+        <h2>Consent</h2>
+        <p>By answering the following questions, you are participating in a study being performed by
+        cognitive scientists in the Stanford Department of Psychology. If you have questions about
+        this research, please contact us at <a href=""mailto:stanfordpsych251@gmail.com"">stanfordpsych251@gmail.com</a>.
+        You must be at least 18 years old to participate. Your participation in this research is
+        voluntary. You may decline to answer any or all of the following questions. You may decline
+        further participation, at any time, without adverse consequences. Your anonymity is assured;
+        the researchers who have requested your participation will not receive any personal
+        information about you.</p>
+      </div>",2.1.0,galinsky2008-pilot-b,low_power,feedback,true,,,,,,,,,,,,,
+z4u4vKCKQkPyz5zG1mR1V9icrk82-86732787,1,welcome,2,instructions,1995,,9372,,2.1.0,galinsky2008-pilot-b,low_power,feedback,,"[{""page_index"":0,""viewing_time"":1995}]",,,,,,,,,,,,
+z4u4vKCKQkPyz5zG1mR1V9icrk82-86732787,2,power_prime,2,survey,6567,"{""essay_declined"":true}",15984,,4.0.0,galinsky2008-pilot-b,low_power,feedback,,,,,true,,,,,,,,,0

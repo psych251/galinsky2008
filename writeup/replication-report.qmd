@@ -88,8 +88,15 @@ bogus_mean <- 9.75
 ## Project links
 
 - **Original paper:** Galinsky, A. D., Magee, J. C., Gruenfeld, D. H, Whitson, J. A., & Liljenquist, K. A. (2008). Power reduces the press of the situation: Implications for creativity, conformity, and dissonance. *Journal of Personality and Social Psychology, 95*(6), 1450–1466. <https://doi.org/10.1037/a0012633>
-- **Preregistration:** <https://osf.io/uxtqz/overview?view_only=bbce0afd06b7427c9f997e1fb052f5f4> *(registered 2026-11-01, before final data collection)*
+
+- **Preregistration:**
+
+  Phase 1: <https://osf.io/uxtqz/overview?view_only=bbce0afd06b7427c9f997e1fb052f5f4> *(registered 2026-11-01, before final data collection)*
+
+  Phase 2: https://osf.io/3gtqx *(registered 2026-11-25, before final data collection)*
+
 - **Live experiment:** https://psych251.github.io/galinsky2008/
+
 - **Repository:** <https://github.com/psych251/galinsky2008.git>
 :::
 
@@ -175,6 +182,18 @@ bogus_mean <- 9.75
 | Claude Code (Claude Opus 5.5) | Revised all the phase 2 rating scales (manipulation check and funnel questions Q 4 + 5) to match the course's survey-design suggestions. Updated the test and report's phase 2 tables, deployed it                                                                                                                                                                                                   | referenced course's survey design best practices lecture + notes, made sure npm tests passed                                                                    |
 +-------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Claude Code (Claude Opus 5.5) | Implemented block randomization for phase 2 condition assignment. Shared counter in Firestone gives each Prolific participant the next slot and each block of 4 holds 2 per condition in a shuffled order. A participant's first assignment is stored under a hashed Prolific ID, so a reload keeps it. Each session records an assignment_method and assignment_slot. Wrote matching security rules | all npm tests passed                                                                                                                                            |
++-------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Claude Code (Claude Opus 5.5) | Moved phase 2 methods addendum before results, and moved phase 2 results from the Discussion into Results. Fixed heading levels and the figure reference, no changes to wording.                                                                                                                                                                                                                     | double checked report still renders and did not change prose                                                                                                    |
++-------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Claude Code (Claude Opus 5.5) | Wrote code for two exploratory tables, @tbl-precision and @tbl-spread. Tables show the SD by phase and condition, extreme scores, and how much less the spread vs the larger sample narrowed the Phase 2 C1.                                                                                                                                                                                         | compared numbers with the Key Statistics table and the rendered output                                                                                          |
++-------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Claude Code (Claude Opus 5.5) | Numbers for Results text: computed phase 2 key test, the manipulation check and the funnel numbers from the report's own code.                                                                                                                                                                                                                                                                       | double checked with results in report                                                                                                                           |
++-------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Claude Code (Claude Opus 5.5) | Audited against assignment: checked the report against the final assignment checklist. Found the missing phase 2 addendum and Discussion, missing phase 2 prereg link,uncommitted data, and the changes I made after registration                                                                                                                                                                    | checked with assignment guidelines in Canvas                                                                                                                    |
++-------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Claude Code (Claude Opus 5.5) | Writing feedback: reviewed phase 2 results and discussion drafts over several rounds for missing content, logic, numbers that did not match data, and formatting. Explained the CI half-width (precision), why SD differed between phases, and what scaled 1-5 averages meant.                                                                                                                       | Chose what feedback to use, wrote all text myself.                                                                                                              |
++-------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Claude Code (Claude Opus 5.5) | Final check to flag files for anything identifying (did not store, but showed counts for me to double check corresponding files)                                                                                                                                                                                                                                                                     | double checked the files before making them public                                                                                                              |
 +-------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | ChatGPT                       | I used ChatGPT to help me understand and clarify aspects of the original study (statistical analyses and conditions). I also used it to brainstorm a possible rescue/extension, especially with deception being the key manipulation. I did not use AI to generate or write the proposal text.                                                                                                       | checked its explanations of the analyses and conditions against the original paper                                                                              |
 +-------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -1081,6 +1100,28 @@ Answer choice: likert scale from 1-5 (1= not at all, 5= a great deal) 
 
 For Q4, I will report the average Q4 score (how much ratings from the bogus sheet influenced theirs, 1-5 ) separately for the high power and low power condition. Similarly for Q5, I will report the average Q5 score (how much people believed the ratings were real, 1-5) separately for each condition. I chose to calculate the mean to avoid picking an arbitrary number on the scale as a cutoff for "believed". 
 
+## Methods addendum (post data collection)
+
+### Actual sample
+
+212 participants started the study, and 150 participants completed the study. 145 participants were analyzed (70 high, 75 low). The phase 2 plan initially specified 62 analyzed per condition from 73 recruited per condition, whcih was above what was anticipated in the plan.
+
+### Exclusions
+
+5 completed sessions were excluded due to missing ratings/suspicion.
+
+### Block randomization
+
+This was implemented to give more balanced groups across the two conditions, and pre-registered. In Phase 2, across the two condtions 70 and 75 people were recruited, comapred to phase 1's drift of 61 and 34.
+
+### Pre-launch live check
+
+My test session with a fake Prolific ID was excluded from phase 2. This change came after registration, so I reported it here.
+
+### Scale wording
+
+The preregistered Q5 says "1 = not at all", but participants saw "none at all". Several typos were also addressed after pre-registration.
+
 ## Results
 
 ```{r}
@@ -1189,13 +1230,108 @@ comparison_plot(Original = original,
                 `Phase 2: extension` = condition_means(phase2))
 ```
 
+The preregistered Student's t-test on 145 analyzed participants found a difference in conformity index scores in the opposite direction from the original study, but in the same direction as in the first phase (t(143) = 1.76, p=.081, d=0.29). This difference was not significant ( +0.41, 95% CI \[-0.05, 0.88\]). See @fig-phase2.
+
+Since the CI includes 0, we cannot rule out that power had no effect on participant’s ratings (a tiny effect in the predicted direction, or an effect in the opposite direction, is still possible). The CI also excluded the original paper’s difference of -0.87 (d= -0.96, recomputed), so the data here do not fit an effect this large in the predicted direction.
+
+Participants' responses to the manipulation check question “how powerful did you feel?”, 1-5) was as follows: 
+
+- High-power: 3.46 (SD = 1.15), n =69
+
+- Low-power: 3.05 (SD = 1.40), n = 74
+
+- Difference: +0.41, 95% CI \[-0.02, 0.83\], t(141) = 1.90, p=.059
+
+All of the responses to the funnel debrief were optional, so the n’s vary. 
+
+- Noticed the ratings: 133 of 144 participants (high-power: 62/69, low-power: 71/75)
+
+- Influence : high-power 2.33 (SD = 1.22, n=69) vs low-power 2.36 (SD= 1.14, n= 74)
+
+- Belief: high-power 3.20 (SD= 1.17, n=70) vs low-power 3.23 (SD = 1.16, n=75)
+
+  Scale: 1 = none at all, 5= a great deal 
+
+```{r}
+#| label: tbl-spread
+#| eval: !expr have_data && have_phase2
+#| tbl-cap: "Exploratory, not preregistered: spread of the conformity index (1–11) by phase and condition, analysed participants. \"Under 5\" counts very low scores; the cutoff of 5 is descriptive only, not an exclusion rule, and the last column shows the SD without those scores. The pooled rows are the SD the CI is built from; the Phase 2 plan assumed Phase 1's pooled SD."
+# Exploratory: why the Phase 2 CI came out narrower than planned. The width of the CI depends
+# on the pooled SD as well as on n, and the Phase 2 plan took its SD from Phase 1 (`basis`,
+# under Power and sample). This shows each phase's spread, how many very low scores each
+# condition had, and the SD once those are set aside. Descriptive only: nobody is excluded.
+low_cut <- 5
+spread_rows <- function(d, phase) {
+  a <- d$analysed |> filter(condition %in% study_conditions) |> mutate(condition = droplevels(condition))
+  by_cond <- a |>
+    group_by(condition) |>
+    summarise(n = n(), SD = sd(conformity), Lowest = min(conformity),
+              `Under 5` = sum(conformity < low_cut),
+              `SD without those` = sd(conformity[conformity >= low_cut]), .groups = "drop") |>
+    mutate(condition = as.character(condition))
+  pooled <- diff_ci(condition_means(d))
+  bind_rows(by_cond,
+            tibble(condition = "Pooled (both conditions)", n = nrow(a), SD = pooled$sd_pooled)) |>
+    mutate(Phase = phase, .before = 1)
+}
+bind_rows(spread_rows(phase1, "Phase 1"), spread_rows(phase2, "Phase 2")) |>
+  transmute(Phase, Condition = condition, n,
+            SD = sprintf("%.2f", SD),
+            Lowest = ifelse(is.na(Lowest), "", sprintf("%.1f", Lowest)),
+            `Under 5` = ifelse(is.na(`Under 5`), "", as.character(`Under 5`)),
+            `SD without those` = ifelse(is.na(`SD without those`), "", sprintf("%.2f", `SD without those`))) |>
+  knitr::kable(align = "llrrrrr")
+```
+
+```{r}
+#| label: tbl-precision
+#| eval: !expr have_data && have_phase2
+#| tbl-cap: "Exploratory, not preregistered: the Phase 2 95% CI half-width (±) as planned, at the planned n with the SD Phase 2 actually had, and as observed. The step from the first row to the second is the effect of the smaller spread; the step from the second to the third is the effect of the larger sample."
+# Separates the two reasons the CI was narrower than planned, using the same CI formula as the
+# key test (Student's t, pooled SD): first swap in Phase 2's pooled SD at the planned n, then
+# use the actual group sizes.
+p2_key <- diff_ci(condition_means(phase2))
+hw <- function(n1, n2, sd) qt(0.975, n1 + n2 - 2) * sd * sqrt(1 / n1 + 1 / n2)
+p2_n <- condition_means(phase2) |> filter(condition %in% study_conditions) |> pull(n)
+tibble(
+  Scenario = c("Planned: planned n, Phase 1's pooled SD",
+               "Planned n, Phase 2's pooled SD",
+               "Observed: actual n, Phase 2's pooled SD"),
+  `n per condition` = c(sprintf("%d / %d", phase2_n_per_group, phase2_n_per_group),
+                        sprintf("%d / %d", phase2_n_per_group, phase2_n_per_group),
+                        paste(p2_n, collapse = " / ")),
+  `Pooled SD` = sprintf("%.2f", c(basis$sd, p2_key$sd_pooled, p2_key$sd_pooled)),
+  `CI half-width` = sprintf("±%.2f", c(hw(phase2_n_per_group, phase2_n_per_group, basis$sd),
+                                       hw(phase2_n_per_group, phase2_n_per_group, p2_key$sd_pooled),
+                                       (p2_key$ci_high - p2_key$ci_low) / 2))
+) |>
+  knitr::kable(align = "llrr")
+```
+
 ## Discussion
 
-::: {.callout-tip icon="false"}
-## Guidance
+### Summary
 
-Compare Phase 2 with Phase 1 and with the original, using the Key statistics table and the figure above. Did the precision improve as you expected? For a rescue, did addressing the plausible reasons recover the effect? For a scientific extension, what does the new condition show? End with what the two phases together say about the original finding.
-:::
+Phase 2’s rescue did not recover the original effect. The direction of the effect was opposite of the original study, but the same as phase 1. It was not significant. 
+
+See the Key Statistics table and \@fig-phase2 for more information. 
+
+### Commentary
+
+The difference in scores from the high and low power groups in the original study was -0.87. In phase 1, the difference went in the opposite direction to +0.60. For phase 2, it was +0.41. Both replications were positive, and excluded the original study’s finding of -0.87. 
+
+Based on the power analysis, I expected the Phase 2 confidence interval to have a margin of about ±0.61. The observed margin was ±0.47, 95% CI \[-0.05, 0.88\] (the observed margin in phase 1 was ± 0.74, 95% CI \[-0.14, 1.35\]).Two factors help to explain this: the larger sample and decreased spread in scores.  The phase 2 sample  was 145 analyzed vs 124 planned (compared to 85 analyzed in Phase 1).
+
+Additionally, the plan in phase 2 assumed an SD of approximately 1.71. The observed SD for this phase was 1.42. This SD was estimated from phase 1, and two very low scores in the low-power condition stretched the SD for this phase (phase 1 low-power SD was 2.11, and if the extreme scores are excluded from the low-power condition, it pushes the SD down to 1.47). The plan assumed more spread than phase 2 actually had, and the CI came out to be narrower than planned. As a result, the range of plausible effects is tighter (and points in the same direction as phase 1), which makes it clearer that the original effect is not consistent with the data from the replication attempts. See \@tbl-spread and \@tbl-precision for more information. 
+
+Results from the manipulation check (high 3.46, low 3.05, p= .059) suggest that the power prime likely did not make online participants feel much more powerful. The funnel debrief results suggested that participants' belief in the bogus evaluation was moderate (avg of 3.2) and equal across conditions. Because belief was similar across both groups, it cannot explain why the high and low power groups did not differ- which points to a weak prime as a potential contributor.  In sum, addressing these aspects of the study did not help recover the effect. 
+
+There were several limitations of these replication attempts. Firstly, the online power prime was weak. Attempts to make it more salient to participants, as well as adding baseline conditions as in the original study could help disentangle the results (but were not added due to time and budget constraints on the course. 
+
+Overall, both phases of the replication attempt offer no support for an effect as large as the original experiment’s with this procedure across two samples. It should be noted that this replication attempt tested the procedure, not the theory. With a weak online prime, the idea that power reduces the influence of your peers could still be true.
+
+\
+\
 
 # Data and code availability
 

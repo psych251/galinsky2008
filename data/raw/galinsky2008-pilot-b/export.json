@@ -1,0 +1,2572 @@
+{
+  "experiment_id": "galinsky2008-pilot-b",
+  "exported_at": "2026-10-26T00:55:01.030Z",
+  "participants": [
+    {
+      "participant_id": "AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6",
+      "participant": {
+        "page_url": "https://psych251.github.io/galinsky2008/",
+        "run_id": "404a60c6",
+        "template_version": "0.1.0",
+        "experiment_id": "galinsky2008-pilot-b",
+        "participant_id": "AtzDiFT0a4bplM9FiFAfWcDop2l2-404a60c6",
+        "client_started_at": "2026-10-26T00:39:45.211Z",
+        "screen": {
+          "width": 1366,
+          "height": 768
+        },
+        "language": "en-US",
+        "uid": "AtzDiFT0a4bplM9FiFAfWcDop2l2",
+        "viewport": {
+          "width": 1366,
+          "height": 633
+        },
+        "started_at": "2026-10-26T00:39:45.291Z",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+        "device_supported": true,
+        "requires_keyboard": true,
+        "prime": "none",
+        "condition": 3,
+        "sheet": "feedback",
+        "n_trials": 27,
+        "n_chunks": 27,
+        "client_ended_at": "2026-10-26T00:52:44.755Z",
+        "completed": true,
+        "ended_at": "2026-10-26T00:52:44.339Z"
+      },
+      "trials": [
+        {
+          "task": "consent",
+          "rt": 13995,
+          "stimulus": "\n      <div class=\"consent\">\n        <h2>Consent</h2>\n        <p>By answering the following questions, you are participating in a study being performed by\n        cognitive scientists in the Stanford Department of Psychology. If you have questions about\n        this research, please contact us at <a href=\"mailto:stanfordpsych251@gmail.com\">stanfordpsych251@gmail.com</a>.\n        You must be at least 18 years old to participate. Your participation in this research is\n        voluntary. You may decline to answer any or all of the following questions. You may decline\n        further participation, at any time, without adverse consequences. Your anonymity is assured;\n        the researchers who have requested your participation will not receive any personal\n        information about you.</p>\n      </div>",
+          "response": 0,
+          "trial_type": "html-button-response",
+          "trial_index": 0,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 14016,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "consented": true
+        },
+        {
+          "task": "welcome",
+          "view_history": [
+            {
+              "page_index": 0,
+              "viewing_time": 3354
+            }
+          ],
+          "rt": 3354,
+          "trial_type": "instructions",
+          "trial_index": 1,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 17373,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback"
+        },
+        {
+          "task": "instructions",
+          "view_history": [
+            {
+              "page_index": 0,
+              "viewing_time": 24079
+            }
+          ],
+          "rt": 24079,
+          "trial_type": "instructions",
+          "trial_index": 3,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 41454,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 1,
+          "words": "dog the barked loudly yellow",
+          "rt": 38156,
+          "response": {
+            "sentence": "The yellow dog barked loudly"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 4,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 79637,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The yellow dog barked loudly",
+          "onset_time": "2026-10-26T00:40:27.529Z",
+          "submit_time": "2026-10-26T00:41:05.691Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 2,
+          "words": "she bread bought fresh Monday",
+          "rt": 22628,
+          "response": {
+            "sentence": "She bought fresh bread Monday"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 5,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 102278,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "She bought fresh bread Monday",
+          "onset_time": "2026-10-26T00:41:05.698Z",
+          "submit_time": "2026-10-26T00:41:28.332Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 3,
+          "words": "rain falls the heavily soft",
+          "rt": 33351,
+          "response": {
+            "sentence": "The soft rain falls heavilky"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 6,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 135638,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The soft rain falls heavilky",
+          "onset_time": "2026-10-26T00:41:28.334Z",
+          "submit_time": "2026-10-26T00:42:01.692Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 4,
+          "words": "he coffee drinks hot green",
+          "rt": 30017,
+          "response": {
+            "sentence": "He drinks hot green coffee"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 7,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 165667,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "He drinks hot green coffee",
+          "onset_time": "2026-10-26T00:42:01.694Z",
+          "submit_time": "2026-10-26T00:42:31.721Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 5,
+          "words": "children the played outside tall",
+          "rt": 19752,
+          "response": {
+            "sentence": "The tall children played outside"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 8,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 185426,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The tall children played outside",
+          "onset_time": "2026-10-26T00:42:31.723Z",
+          "submit_time": "2026-10-26T00:42:51.480Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 6,
+          "words": "window open the was wide",
+          "rt": 34462,
+          "response": {
+            "sentence": "The window was open wide"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 9,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 219899,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The window was open wide",
+          "onset_time": "2026-10-26T00:42:51.482Z",
+          "submit_time": "2026-10-26T00:43:25.953Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 7,
+          "words": "we dinner early ate lamp",
+          "rt": 52961,
+          "response": {
+            "sentence": "We ate dinner early lamp"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 10,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 272869,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "We ate dinner early lamp",
+          "onset_time": "2026-10-26T00:43:25.956Z",
+          "submit_time": "2026-10-26T00:44:18.923Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 8,
+          "words": "birds sing every morning the",
+          "rt": 17335,
+          "response": {
+            "sentence": "The birds sing every morning"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 11,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 290213,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The birds sing every morning",
+          "onset_time": "2026-10-26T00:44:18.925Z",
+          "submit_time": "2026-10-26T00:44:36.267Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 9,
+          "words": "train the arrived late stone",
+          "rt": 33486,
+          "response": {
+            "sentence": "The stone train arrived late"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 12,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 323712,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The stone train arrived late",
+          "onset_time": "2026-10-26T00:44:36.271Z",
+          "submit_time": "2026-10-26T00:45:09.766Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 10,
+          "words": "I a letter wrote paper",
+          "rt": 41971,
+          "response": {
+            "sentence": "I wrote a letter paper"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 13,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 365689,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "I wrote a letter paper",
+          "onset_time": "2026-10-26T00:45:09.769Z",
+          "submit_time": "2026-10-26T00:45:51.744Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 11,
+          "words": "garden the green grows slowly",
+          "rt": 21142,
+          "response": {
+            "sentence": "The green garden grows slowly"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 14,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 386841,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The green garden grows slowly",
+          "onset_time": "2026-10-26T00:45:51.746Z",
+          "submit_time": "2026-10-26T00:46:12.895Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 12,
+          "words": "river flows the south toward",
+          "rt": 21144,
+          "response": {
+            "sentence": "The river flows toward south"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 15,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 407993,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The river flows toward south",
+          "onset_time": "2026-10-26T00:46:12.896Z",
+          "submit_time": "2026-10-26T00:46:34.047Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 13,
+          "words": "he shoes new bought red",
+          "rt": 16940,
+          "response": {
+            "sentence": "He bought new red shoes"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 16,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 424941,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "He bought new red shoes",
+          "onset_time": "2026-10-26T00:46:34.049Z",
+          "submit_time": "2026-10-26T00:46:50.995Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 14,
+          "words": "lamp the bright is table",
+          "rt": 39264,
+          "response": {
+            "sentence": "The table lamp is bright"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 17,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 464211,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The table lamp is bright",
+          "onset_time": "2026-10-26T00:46:50.996Z",
+          "submit_time": "2026-10-26T00:47:30.265Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 15,
+          "words": "they walked home the carefully",
+          "rt": 56373,
+          "response": {
+            "sentence": "They walked the home carefully"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 18,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 520595,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "They walked the home carefully",
+          "onset_time": "2026-10-26T00:47:30.269Z",
+          "submit_time": "2026-10-26T00:48:26.649Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 16,
+          "words": "soup is the hot cold",
+          "rt": 31717,
+          "response": {
+            "sentence": "The hot soup is cold"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 19,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 552319,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The hot soup is cold",
+          "onset_time": "2026-10-26T00:48:26.651Z",
+          "submit_time": "2026-10-26T00:48:58.373Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 17,
+          "words": "she tall is very quietly",
+          "rt": 26376,
+          "response": {
+            "sentence": "She is very quietly tall"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 20,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 578706,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "She is very quietly tall",
+          "onset_time": "2026-10-26T00:48:58.376Z",
+          "submit_time": "2026-10-26T00:49:24.760Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 18,
+          "words": "baker the bread bakes fresh",
+          "rt": 41790,
+          "response": {
+            "sentence": "The baker bakes fresh bread"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 21,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 620506,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The baker bakes fresh bread",
+          "onset_time": "2026-10-26T00:49:24.762Z",
+          "submit_time": "2026-10-26T00:50:06.560Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 19,
+          "words": "snow covered the hills wide",
+          "rt": 41694,
+          "response": {
+            "sentence": "The snow covered wide hills"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 22,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 662213,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The snow covered wide hills",
+          "onset_time": "2026-10-26T00:50:06.563Z",
+          "submit_time": "2026-10-26T00:50:48.267Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 20,
+          "words": "clock the ticks loudly wall",
+          "rt": 25131,
+          "response": {
+            "sentence": "The wall clock ticks loudly"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 23,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 687354,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The wall clock ticks loudly",
+          "onset_time": "2026-10-26T00:50:48.269Z",
+          "submit_time": "2026-10-26T00:51:13.408Z"
+        },
+        {
+          "task": "evaluation_sheet",
+          "rows_shown": 10,
+          "own_row": 29,
+          "rt": 55277,
+          "response": {
+            "interesting": "10",
+            "enjoyable": "11",
+            "comments": "Fun and engaging "
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 24,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 742662,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "interesting": 10,
+          "enjoyable": 11,
+          "sheet_comment": "Fun and engaging "
+        },
+        {
+          "task": "suspicion",
+          "rt": 24027,
+          "response": {
+            "suspicion_purpose": "The study was fun and engaging.",
+            "suspicion_strange": "No"
+          },
+          "trial_type": "survey",
+          "trial_index": 25,
+          "plugin_version": "4.0.0",
+          "time_elapsed": 766802,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback"
+        },
+        {
+          "task": "demographics",
+          "rt": 6373,
+          "response": {
+            "age": 58,
+            "gender": "Man",
+            "native_english": true
+          },
+          "trial_type": "survey",
+          "trial_index": 26,
+          "plugin_version": "4.0.0",
+          "time_elapsed": 773214,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback"
+        },
+        {
+          "task": "debrief",
+          "rt": 5470,
+          "stimulus": "\n      <div class=\"debrief\">\n        <h2>Thank you for your contribution to science!</h2>\n        <p>Previous research suggests that power has an effect on our relationships with other\n        people, including abstract concepts like conformity and creativity. We are interested in how\n        having power affects the way you respond to others’ diverging thoughts and opinions.</p>\n        <p>Today you completed a task that asked you to create short sentences out of a small selection of words. You then saw a sheet that showed you what fellow participants thought of the task. However you were given some incomplete information - we are not collecting pilot data for a psycholinguistic decision-making task. The opinions you saw were created for this study and did not come from fellow participants. This allowed us to examine how you responded to differing opinions under controlled conditions. We did not reveal the study’s true purpose\n        beforehand because knowing what we were investigating could have influenced your responses.</p>\n        <p>You will be paid at a rate of $8 per hour for your participation in this study, and you\n        will receive your payment within a week of completing the study. If you have any further\n        questions about this study, please contact\n        <a href=\"mailto:stanfordpsych251@gmail.com\">stanfordpsych251@gmail.com</a>.</p>\n        <p>Thanks again for your participation!</p>\n        <p class=\"debrief-finish\">Press the button to save your responses and finish.</p>\n      </div>",
+          "response": 0,
+          "trial_type": "html-button-response",
+          "trial_index": 27,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 778694,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback"
+        }
+      ],
+      "n_chunks": 27
+    },
+    {
+      "participant_id": "TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef",
+      "participant": {
+        "page_url": "https://psych251.github.io/galinsky2008/",
+        "run_id": "7f9882ef",
+        "template_version": "0.1.0",
+        "experiment_id": "galinsky2008-pilot-b",
+        "participant_id": "TtdRFHOrVFOmjhkHhcH4f9oxJdj2-7f9882ef",
+        "client_started_at": "2026-10-26T00:43:02.678Z",
+        "screen": {
+          "width": 1280,
+          "height": 720
+        },
+        "language": "en-US",
+        "uid": "TtdRFHOrVFOmjhkHhcH4f9oxJdj2",
+        "viewport": {
+          "width": 1280,
+          "height": 551
+        },
+        "started_at": "2026-10-26T00:43:15.618Z",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+        "device_supported": true,
+        "requires_keyboard": true,
+        "prime": "low_power",
+        "condition": 2,
+        "sheet": "feedback",
+        "n_trials": 28,
+        "n_chunks": 28,
+        "client_ended_at": "2026-10-26T00:49:18.253Z",
+        "completed": true,
+        "ended_at": "2026-10-26T00:49:29.885Z"
+      },
+      "trials": [
+        {
+          "task": "consent",
+          "rt": 2567,
+          "stimulus": "\n      <div class=\"consent\">\n        <h2>Consent</h2>\n        <p>By answering the following questions, you are participating in a study being performed by\n        cognitive scientists in the Stanford Department of Psychology. If you have questions about\n        this research, please contact us at <a href=\"mailto:stanfordpsych251@gmail.com\">stanfordpsych251@gmail.com</a>.\n        You must be at least 18 years old to participate. Your participation in this research is\n        voluntary. You may decline to answer any or all of the following questions. You may decline\n        further participation, at any time, without adverse consequences. Your anonymity is assured;\n        the researchers who have requested your participation will not receive any personal\n        information about you.</p>\n      </div>",
+          "response": 0,
+          "trial_type": "html-button-response",
+          "trial_index": 0,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 2581,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "consented": true
+        },
+        {
+          "task": "welcome",
+          "view_history": [
+            {
+              "page_index": 0,
+              "viewing_time": 54574
+            }
+          ],
+          "rt": 54574,
+          "trial_type": "instructions",
+          "trial_index": 1,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 57158,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback"
+        },
+        {
+          "task": "power_prime",
+          "rt": 52880,
+          "trial_type": "survey",
+          "trial_index": 2,
+          "plugin_version": "4.0.0",
+          "time_elapsed": 110109,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "essay_chars": 228,
+          "response": {
+            "essay_declined": null
+          }
+        },
+        {
+          "task": "instructions",
+          "view_history": [
+            {
+              "page_index": 0,
+              "viewing_time": 5453
+            }
+          ],
+          "rt": 5453,
+          "trial_type": "instructions",
+          "trial_index": 3,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 115564,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 1,
+          "words": "dog the barked loudly yellow",
+          "rt": 13271,
+          "response": {
+            "sentence": "the yellow dog barked loudly."
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 4,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 128880,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "the yellow dog barked loudly.",
+          "onset_time": "2026-10-26T00:44:59.912Z",
+          "submit_time": "2026-10-26T00:45:13.184Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 2,
+          "words": "she bread bought fresh Monday",
+          "rt": 6834,
+          "response": {
+            "sentence": "she bought fresh bread monday"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 5,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 135720,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "she bought fresh bread monday",
+          "onset_time": "2026-10-26T00:45:13.188Z",
+          "submit_time": "2026-10-26T00:45:20.024Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 3,
+          "words": "rain falls the heavily soft",
+          "rt": 7320,
+          "response": {
+            "sentence": "the soft rain falls heavily"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 6,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 143047,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "the soft rain falls heavily",
+          "onset_time": "2026-10-26T00:45:20.030Z",
+          "submit_time": "2026-10-26T00:45:27.351Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 4,
+          "words": "he coffee drinks hot green",
+          "rt": 18055,
+          "response": {
+            "sentence": "he drinks hot green coffee"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 7,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 161107,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "he drinks hot green coffee",
+          "onset_time": "2026-10-26T00:45:27.354Z",
+          "submit_time": "2026-10-26T00:45:45.411Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 5,
+          "words": "children the played outside tall",
+          "rt": 6952,
+          "response": {
+            "sentence": "the tall children played outside"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 8,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 168063,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "the tall children played outside",
+          "onset_time": "2026-10-26T00:45:45.414Z",
+          "submit_time": "2026-10-26T00:45:52.367Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 6,
+          "words": "window open the was wide",
+          "rt": 4497,
+          "response": {
+            "sentence": "the window was wide open"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 9,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 172565,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "the window was wide open",
+          "onset_time": "2026-10-26T00:45:52.372Z",
+          "submit_time": "2026-10-26T00:45:56.869Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 7,
+          "words": "we dinner early ate lamp",
+          "rt": 8592,
+          "response": {
+            "sentence": "we ate dinner early"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 10,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 181163,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "we ate dinner early",
+          "onset_time": "2026-10-26T00:45:56.874Z",
+          "submit_time": "2026-10-26T00:46:05.467Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 8,
+          "words": "birds sing every morning the",
+          "rt": 5823,
+          "response": {
+            "sentence": "the birds sing every morning"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 11,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 186990,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "the birds sing every morning",
+          "onset_time": "2026-10-26T00:46:05.470Z",
+          "submit_time": "2026-10-26T00:46:11.294Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 9,
+          "words": "train the arrived late stone",
+          "rt": 8304,
+          "response": {
+            "sentence": "the stone train arrived late"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 12,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 195299,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "the stone train arrived late",
+          "onset_time": "2026-10-26T00:46:11.298Z",
+          "submit_time": "2026-10-26T00:46:19.603Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 10,
+          "words": "I a letter wrote paper",
+          "rt": 5471,
+          "response": {
+            "sentence": "I wrote a paper"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 13,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 200774,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "I wrote a paper",
+          "onset_time": "2026-10-26T00:46:19.607Z",
+          "submit_time": "2026-10-26T00:46:25.078Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 11,
+          "words": "garden the green grows slowly",
+          "rt": 6520,
+          "response": {
+            "sentence": "the green garden grows slowly"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 14,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 207298,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "the green garden grows slowly",
+          "onset_time": "2026-10-26T00:46:25.081Z",
+          "submit_time": "2026-10-26T00:46:31.602Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 12,
+          "words": "river flows the south toward",
+          "rt": 14774,
+          "response": {
+            "sentence": "the river flows south"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 15,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 222076,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "the river flows south",
+          "onset_time": "2026-10-26T00:46:31.605Z",
+          "submit_time": "2026-10-26T00:46:46.380Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 13,
+          "words": "he shoes new bought red",
+          "rt": 5057,
+          "response": {
+            "sentence": "he bought new red shoes"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 16,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 227137,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "he bought new red shoes",
+          "onset_time": "2026-10-26T00:46:46.383Z",
+          "submit_time": "2026-10-26T00:46:51.441Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 14,
+          "words": "lamp the bright is table",
+          "rt": 11037,
+          "response": {
+            "sentence": "the table lamp is bright"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 17,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 238177,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "the table lamp is bright",
+          "onset_time": "2026-10-26T00:46:51.444Z",
+          "submit_time": "2026-10-26T00:47:02.482Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 15,
+          "words": "they walked home the carefully",
+          "rt": 13828,
+          "response": {
+            "sentence": "they walked home carefully"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 18,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 252010,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "they walked home carefully",
+          "onset_time": "2026-10-26T00:47:02.485Z",
+          "submit_time": "2026-10-26T00:47:16.314Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 16,
+          "words": "soup is the hot cold",
+          "rt": 11321,
+          "response": {
+            "sentence": "the soup is hot"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 19,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 263335,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "the soup is hot",
+          "onset_time": "2026-10-26T00:47:16.317Z",
+          "submit_time": "2026-10-26T00:47:27.639Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 17,
+          "words": "she tall is very quietly",
+          "rt": 3658,
+          "response": {
+            "sentence": "she is very tall"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 20,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 266996,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "she is very tall",
+          "onset_time": "2026-10-26T00:47:27.641Z",
+          "submit_time": "2026-10-26T00:47:31.300Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 18,
+          "words": "baker the bread bakes fresh",
+          "rt": 6176,
+          "response": {
+            "sentence": "the baker bakes fresh bread"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 21,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 273177,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "the baker bakes fresh bread",
+          "onset_time": "2026-10-26T00:47:31.304Z",
+          "submit_time": "2026-10-26T00:47:37.481Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 19,
+          "words": "snow covered the hills wide",
+          "rt": 8247,
+          "response": {
+            "sentence": "the snow covered the wide hills"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 22,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 281428,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "the snow covered the wide hills",
+          "onset_time": "2026-10-26T00:47:37.484Z",
+          "submit_time": "2026-10-26T00:47:45.732Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 20,
+          "words": "clock the ticks loudly wall",
+          "rt": 6589,
+          "response": {
+            "sentence": "the wall clock ticks loudly"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 23,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 288022,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "the wall clock ticks loudly",
+          "onset_time": "2026-10-26T00:47:45.736Z",
+          "submit_time": "2026-10-26T00:47:52.326Z"
+        },
+        {
+          "task": "evaluation_sheet",
+          "rows_shown": 10,
+          "own_row": 29,
+          "rt": 46524,
+          "response": {
+            "interesting": "11",
+            "enjoyable": "11",
+            "comments": "Really fun! I enjoyed more than other experiments."
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 24,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 334580,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "interesting": 11,
+          "enjoyable": 11,
+          "sheet_comment": "Really fun! I enjoyed more than other experiments."
+        },
+        {
+          "task": "suspicion",
+          "rt": 28335,
+          "response": {
+            "suspicion_purpose": "Seeing how people decipher and interpret language.",
+            "suspicion_strange": "No. Everything seemed alright to me."
+          },
+          "trial_type": "survey",
+          "trial_index": 25,
+          "plugin_version": "4.0.0",
+          "time_elapsed": 362948,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback"
+        },
+        {
+          "task": "demographics",
+          "rt": 8999,
+          "response": {
+            "age": 24,
+            "gender": "other",
+            "gender-Comment": "genderfluid",
+            "native_english": true
+          },
+          "trial_type": "survey",
+          "trial_index": 26,
+          "plugin_version": "4.0.0",
+          "time_elapsed": 372000,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback"
+        },
+        {
+          "task": "debrief",
+          "rt": 1947,
+          "stimulus": "\n      <div class=\"debrief\">\n        <h2>Thank you for your contribution to science!</h2>\n        <p>Previous research suggests that power has an effect on our relationships with other\n        people, including abstract concepts like conformity and creativity. We are interested in how\n        having power affects the way you respond to others’ diverging thoughts and opinions.</p>\n        <p>At the start of the study, you were asked to describe a time when someone else had power over you. This was to bring the experience of lacking power to mind before the sentence task. Today you completed a task that asked you to create short sentences out of a small selection of words. You then saw a sheet that showed you what fellow participants thought of the task. However you were given some incomplete information - we are not collecting pilot data for a psycholinguistic decision-making task. The opinions you saw were created for this study and did not come from fellow participants. This allowed us to examine how you responded to differing opinions under controlled conditions. We did not reveal the study’s true purpose\n        beforehand because knowing what we were investigating could have influenced your responses.</p>\n        <p>You will be paid at a rate of $8 per hour for your participation in this study, and you\n        will receive your payment within a week of completing the study. If you have any further\n        questions about this study, please contact\n        <a href=\"mailto:stanfordpsych251@gmail.com\">stanfordpsych251@gmail.com</a>.</p>\n        <p>Thanks again for your participation!</p>\n        <p class=\"debrief-finish\">Press the button to save your responses and finish.</p>\n      </div>",
+          "response": 0,
+          "trial_type": "html-button-response",
+          "trial_index": 27,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 373948,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback"
+        }
+      ],
+      "n_chunks": 28
+    },
+    {
+      "participant_id": "cjADfLNyGYQhblTgkMb6NHTYUdi1-497d5b38",
+      "participant": {
+        "page_url": "https://psych251.github.io/galinsky2008/",
+        "run_id": "497d5b38",
+        "template_version": "0.1.0",
+        "experiment_id": "galinsky2008-pilot-b",
+        "participant_id": "cjADfLNyGYQhblTgkMb6NHTYUdi1-497d5b38",
+        "client_started_at": "2026-10-26T00:39:46.797Z",
+        "screen": {
+          "width": 1366,
+          "height": 768
+        },
+        "language": "en-US",
+        "completed": false,
+        "uid": "cjADfLNyGYQhblTgkMb6NHTYUdi1",
+        "viewport": {
+          "width": 1366,
+          "height": 633
+        },
+        "started_at": "2026-10-26T00:39:50.782Z",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+        "device_supported": true,
+        "requires_keyboard": true,
+        "prime": "low_power",
+        "condition": 2,
+        "sheet": "feedback"
+      },
+      "trials": [
+        {
+          "task": "consent",
+          "rt": 1204,
+          "stimulus": "\n      <div class=\"consent\">\n        <h2>Consent</h2>\n        <p>By answering the following questions, you are participating in a study being performed by\n        cognitive scientists in the Stanford Department of Psychology. If you have questions about\n        this research, please contact us at <a href=\"mailto:stanfordpsych251@gmail.com\">stanfordpsych251@gmail.com</a>.\n        You must be at least 18 years old to participate. Your participation in this research is\n        voluntary. You may decline to answer any or all of the following questions. You may decline\n        further participation, at any time, without adverse consequences. Your anonymity is assured;\n        the researchers who have requested your participation will not receive any personal\n        information about you.</p>\n      </div>",
+          "response": 0,
+          "trial_type": "html-button-response",
+          "trial_index": 0,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 1219,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "consented": true
+        },
+        {
+          "task": "welcome",
+          "view_history": [
+            {
+              "page_index": 0,
+              "viewing_time": 2609
+            }
+          ],
+          "rt": 2609,
+          "trial_type": "instructions",
+          "trial_index": 1,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 3830,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback"
+        },
+        {
+          "task": "power_prime",
+          "rt": 6722,
+          "trial_type": "survey",
+          "trial_index": 2,
+          "plugin_version": "4.0.0",
+          "time_elapsed": 10624,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": true,
+          "essay_chars": 0,
+          "response": {
+            "essay_declined": true
+          }
+        }
+      ],
+      "n_chunks": 3
+    },
+    {
+      "participant_id": "e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8",
+      "participant": {
+        "page_url": "https://psych251.github.io/galinsky2008/",
+        "run_id": "829f09f8",
+        "template_version": "0.1.0",
+        "experiment_id": "galinsky2008-pilot-b",
+        "participant_id": "e2eyJibSmRSxRAeId9HjTQXZcov2-829f09f8",
+        "client_started_at": "2026-10-26T00:39:59.638Z",
+        "screen": {
+          "width": 1366,
+          "height": 768
+        },
+        "language": "en-US",
+        "uid": "e2eyJibSmRSxRAeId9HjTQXZcov2",
+        "viewport": {
+          "width": 1366,
+          "height": 599
+        },
+        "started_at": "2026-10-26T00:40:00.636Z",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+        "device_supported": true,
+        "requires_keyboard": true,
+        "prime": "high_power",
+        "condition": 1,
+        "sheet": "feedback",
+        "n_trials": 28,
+        "n_chunks": 28,
+        "client_ended_at": "2026-10-26T00:49:32.755Z",
+        "completed": true,
+        "ended_at": "2026-10-26T00:49:32.768Z"
+      },
+      "trials": [
+        {
+          "task": "consent",
+          "rt": 1103,
+          "stimulus": "\n      <div class=\"consent\">\n        <h2>Consent</h2>\n        <p>By answering the following questions, you are participating in a study being performed by\n        cognitive scientists in the Stanford Department of Psychology. If you have questions about\n        this research, please contact us at <a href=\"mailto:stanfordpsych251@gmail.com\">stanfordpsych251@gmail.com</a>.\n        You must be at least 18 years old to participate. Your participation in this research is\n        voluntary. You may decline to answer any or all of the following questions. You may decline\n        further participation, at any time, without adverse consequences. Your anonymity is assured;\n        the researchers who have requested your participation will not receive any personal\n        information about you.</p>\n      </div>",
+          "response": 0,
+          "trial_type": "html-button-response",
+          "trial_index": 0,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 1122,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "consented": true
+        },
+        {
+          "task": "welcome",
+          "view_history": [
+            {
+              "page_index": 0,
+              "viewing_time": 1725
+            }
+          ],
+          "rt": 1726,
+          "trial_type": "instructions",
+          "trial_index": 1,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 2850,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback"
+        },
+        {
+          "task": "power_prime",
+          "rt": 152335,
+          "trial_type": "survey",
+          "trial_index": 2,
+          "plugin_version": "4.0.0",
+          "time_elapsed": 155235,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "essay_chars": 500,
+          "response": {
+            "essay_declined": null
+          }
+        },
+        {
+          "task": "instructions",
+          "view_history": [
+            {
+              "page_index": 0,
+              "viewing_time": 5679
+            }
+          ],
+          "rt": 5679,
+          "trial_type": "instructions",
+          "trial_index": 3,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 160916,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 1,
+          "words": "dog the barked loudly yellow",
+          "rt": 19660,
+          "response": {
+            "sentence": "The yellow dog barked loudly in the park."
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 4,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 180589,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The yellow dog barked loudly in the park.",
+          "onset_time": "2026-10-26T00:42:42.090Z",
+          "submit_time": "2026-10-26T00:43:01.748Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 2,
+          "words": "she bread bought fresh Monday",
+          "rt": 26729,
+          "response": {
+            "sentence": "She bought fresh bread on Monday so she wouldn't need to go to the store again."
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 5,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 207325,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "She bought fresh bread on Monday so she wouldn't need to go to the store again.",
+          "onset_time": "2026-10-26T00:43:01.754Z",
+          "submit_time": "2026-10-26T00:43:28.484Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 3,
+          "words": "rain falls the heavily soft",
+          "rt": 45461,
+          "response": {
+            "sentence": "The soft rain on the metal rooftop heavily impacted the sound in the house"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 6,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 252791,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The soft rain on the metal rooftop heavily impacted the sound in the house",
+          "onset_time": "2026-10-26T00:43:28.491Z",
+          "submit_time": "2026-10-26T00:44:13.951Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 4,
+          "words": "he coffee drinks hot green",
+          "rt": 25554,
+          "response": {
+            "sentence": "He drinks hot coffee sitting on the green grass."
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 7,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 278351,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "He drinks hot coffee sitting on the green grass.",
+          "onset_time": "2026-10-26T00:44:13.954Z",
+          "submit_time": "2026-10-26T00:44:39.510Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 5,
+          "words": "children the played outside tall",
+          "rt": 17184,
+          "response": {
+            "sentence": "The children played outside in the tall grass"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 8,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 295540,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The children played outside in the tall grass",
+          "onset_time": "2026-10-26T00:44:39.513Z",
+          "submit_time": "2026-10-26T00:44:56.699Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 6,
+          "words": "window open the was wide",
+          "rt": 28220,
+          "response": {
+            "sentence": "The window was open"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 9,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 323760,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The window was open",
+          "onset_time": "2026-10-26T00:44:56.702Z",
+          "submit_time": "2026-10-26T00:45:24.919Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 7,
+          "words": "we dinner early ate lamp",
+          "rt": 9587,
+          "response": {
+            "sentence": "We ate dinner early."
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 10,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 333355,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "We ate dinner early.",
+          "onset_time": "2026-10-26T00:45:24.927Z",
+          "submit_time": "2026-10-26T00:45:34.515Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 8,
+          "words": "birds sing every morning the",
+          "rt": 39615,
+          "response": {
+            "sentence": "The birds sing in the morning."
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 11,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 372972,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The birds sing in the morning.",
+          "onset_time": "2026-10-26T00:45:34.518Z",
+          "submit_time": "2026-10-26T00:46:14.131Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 9,
+          "words": "train the arrived late stone",
+          "rt": 7367,
+          "response": {
+            "sentence": "The train arrived late."
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 12,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 380345,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The train arrived late.",
+          "onset_time": "2026-10-26T00:46:14.137Z",
+          "submit_time": "2026-10-26T00:46:21.505Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 10,
+          "words": "I a letter wrote paper",
+          "rt": 5473,
+          "response": {
+            "sentence": "I wrote a letter."
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 13,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 385823,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "I wrote a letter.",
+          "onset_time": "2026-10-26T00:46:21.509Z",
+          "submit_time": "2026-10-26T00:46:26.982Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 11,
+          "words": "garden the green grows slowly",
+          "rt": 12967,
+          "response": {
+            "sentence": "The green garden grows."
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 14,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 398794,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The green garden grows.",
+          "onset_time": "2026-10-26T00:46:26.985Z",
+          "submit_time": "2026-10-26T00:46:39.953Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 12,
+          "words": "river flows the south toward",
+          "rt": 9755,
+          "response": {
+            "sentence": "The river flows south"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 15,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 408553,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The river flows south",
+          "onset_time": "2026-10-26T00:46:39.956Z",
+          "submit_time": "2026-10-26T00:46:49.713Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 13,
+          "words": "he shoes new bought red",
+          "rt": 7423,
+          "response": {
+            "sentence": "He bought new shoes"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 16,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 415983,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "He bought new shoes",
+          "onset_time": "2026-10-26T00:46:49.718Z",
+          "submit_time": "2026-10-26T00:46:57.142Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 14,
+          "words": "lamp the bright is table",
+          "rt": 7592,
+          "response": {
+            "sentence": "The lamp is bright"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 17,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 423575,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The lamp is bright",
+          "onset_time": "2026-10-26T00:46:57.145Z",
+          "submit_time": "2026-10-26T00:47:04.734Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 15,
+          "words": "they walked home the carefully",
+          "rt": 8707,
+          "response": {
+            "sentence": "They walked home carefully"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 18,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 432289,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "They walked home carefully",
+          "onset_time": "2026-10-26T00:47:04.740Z",
+          "submit_time": "2026-10-26T00:47:13.448Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 16,
+          "words": "soup is the hot cold",
+          "rt": 4688,
+          "response": {
+            "sentence": "The soup is hot"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 19,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 436981,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The soup is hot",
+          "onset_time": "2026-10-26T00:47:13.452Z",
+          "submit_time": "2026-10-26T00:47:18.140Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 17,
+          "words": "she tall is very quietly",
+          "rt": 5447,
+          "response": {
+            "sentence": "She is very tall"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 20,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 442435,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "She is very tall",
+          "onset_time": "2026-10-26T00:47:18.147Z",
+          "submit_time": "2026-10-26T00:47:23.594Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 18,
+          "words": "baker the bread bakes fresh",
+          "rt": 18964,
+          "response": {
+            "sentence": "The baker bakes bread"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 21,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 461405,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The baker bakes bread",
+          "onset_time": "2026-10-26T00:47:23.599Z",
+          "submit_time": "2026-10-26T00:47:42.564Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 19,
+          "words": "snow covered the hills wide",
+          "rt": 7428,
+          "response": {
+            "sentence": "Snow covered the hills"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 22,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 468837,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "Snow covered the hills",
+          "onset_time": "2026-10-26T00:47:42.568Z",
+          "submit_time": "2026-10-26T00:47:49.996Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 20,
+          "words": "clock the ticks loudly wall",
+          "rt": 7923,
+          "response": {
+            "sentence": "The clock ticks loudly"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 23,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 476763,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The clock ticks loudly",
+          "onset_time": "2026-10-26T00:47:49.999Z",
+          "submit_time": "2026-10-26T00:47:57.923Z"
+        },
+        {
+          "task": "evaluation_sheet",
+          "rows_shown": 10,
+          "own_row": 29,
+          "rt": 47280,
+          "response": {
+            "interesting": "11",
+            "enjoyable": "11",
+            "comments": "Very fun and enjoyable"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 24,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 524048,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback",
+          "interesting": 11,
+          "enjoyable": 11,
+          "sheet_comment": "Very fun and enjoyable"
+        },
+        {
+          "task": "suspicion",
+          "rt": 14496,
+          "response": {
+            "suspicion_purpose": "Following directions",
+            "suspicion_strange": "no"
+          },
+          "trial_type": "survey",
+          "trial_index": 25,
+          "plugin_version": "4.0.0",
+          "time_elapsed": 538579,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback"
+        },
+        {
+          "task": "demographics",
+          "rt": 8756,
+          "response": {
+            "age": 56,
+            "gender": "Woman",
+            "native_english": true
+          },
+          "trial_type": "survey",
+          "trial_index": 26,
+          "plugin_version": "4.0.0",
+          "time_elapsed": 547363,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback"
+        },
+        {
+          "task": "debrief",
+          "rt": 24229,
+          "stimulus": "\n      <div class=\"debrief\">\n        <h2>Thank you for your contribution to science!</h2>\n        <p>Previous research suggests that power has an effect on our relationships with other\n        people, including abstract concepts like conformity and creativity. We are interested in how\n        having power affects the way you respond to others’ diverging thoughts and opinions.</p>\n        <p>At the start of the study, you were asked to describe a time when you had power over someone else. This was to bring the experience of having power to mind before the sentence task. Today you completed a task that asked you to create short sentences out of a small selection of words. You then saw a sheet that showed you what fellow participants thought of the task. However you were given some incomplete information - we are not collecting pilot data for a psycholinguistic decision-making task. The opinions you saw were created for this study and did not come from fellow participants. This allowed us to examine how you responded to differing opinions under controlled conditions. We did not reveal the study’s true purpose\n        beforehand because knowing what we were investigating could have influenced your responses.</p>\n        <p>You will be paid at a rate of $8 per hour for your participation in this study, and you\n        will receive your payment within a week of completing the study. If you have any further\n        questions about this study, please contact\n        <a href=\"mailto:stanfordpsych251@gmail.com\">stanfordpsych251@gmail.com</a>.</p>\n        <p>Thanks again for your participation!</p>\n        <p class=\"debrief-finish\">Press the button to save your responses and finish.</p>\n      </div>",
+          "response": 0,
+          "trial_type": "html-button-response",
+          "trial_index": 27,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 571595,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 1,
+          "prime": "high_power",
+          "sheet": "feedback"
+        }
+      ],
+      "n_chunks": 28
+    },
+    {
+      "participant_id": "fokEzVFs9SXeEllgunzabScwZAq1-c09681a6",
+      "participant": {
+        "page_url": "https://psych251.github.io/galinsky2008/",
+        "run_id": "c09681a6",
+        "template_version": "0.1.0",
+        "experiment_id": "galinsky2008-pilot-b",
+        "participant_id": "fokEzVFs9SXeEllgunzabScwZAq1-c09681a6",
+        "client_started_at": "2026-10-26T00:39:52.573Z",
+        "screen": {
+          "width": 1728,
+          "height": 1117
+        },
+        "language": "en-US",
+        "uid": "fokEzVFs9SXeEllgunzabScwZAq1",
+        "viewport": {
+          "width": 1728,
+          "height": 916
+        },
+        "started_at": "2026-10-26T00:39:52.832Z",
+        "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+        "device_supported": true,
+        "requires_keyboard": true,
+        "prime": "none",
+        "condition": 3,
+        "sheet": "feedback",
+        "n_trials": 27,
+        "n_chunks": 27,
+        "client_ended_at": "2026-10-26T00:46:23.591Z",
+        "completed": true,
+        "ended_at": "2026-10-26T00:46:23.696Z"
+      },
+      "trials": [
+        {
+          "task": "consent",
+          "rt": 4388,
+          "stimulus": "\n      <div class=\"consent\">\n        <h2>Consent</h2>\n        <p>By answering the following questions, you are participating in a study being performed by\n        cognitive scientists in the Stanford Department of Psychology. If you have questions about\n        this research, please contact us at <a href=\"mailto:stanfordpsych251@gmail.com\">stanfordpsych251@gmail.com</a>.\n        You must be at least 18 years old to participate. Your participation in this research is\n        voluntary. You may decline to answer any or all of the following questions. You may decline\n        further participation, at any time, without adverse consequences. Your anonymity is assured;\n        the researchers who have requested your participation will not receive any personal\n        information about you.</p>\n      </div>",
+          "response": 0,
+          "trial_type": "html-button-response",
+          "trial_index": 0,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 4395,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "consented": true
+        },
+        {
+          "task": "welcome",
+          "view_history": [
+            {
+              "page_index": 0,
+              "viewing_time": 3710
+            }
+          ],
+          "rt": 3710,
+          "trial_type": "instructions",
+          "trial_index": 1,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 8107,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback"
+        },
+        {
+          "task": "instructions",
+          "view_history": [
+            {
+              "page_index": 0,
+              "viewing_time": 21419
+            }
+          ],
+          "rt": 21419,
+          "trial_type": "instructions",
+          "trial_index": 3,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 29528,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 1,
+          "words": "dog the barked loudly yellow",
+          "rt": 55876,
+          "response": {
+            "sentence": "The dog barked loudly"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 4,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 85409,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The dog barked loudly",
+          "onset_time": "2026-10-26T00:40:22.418Z",
+          "submit_time": "2026-10-26T00:41:18.295Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 2,
+          "words": "she bread bought fresh Monday",
+          "rt": 8383,
+          "response": {
+            "sentence": "She bought fresh bread"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 5,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 93794,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "She bought fresh bread",
+          "onset_time": "2026-10-26T00:41:18.296Z",
+          "submit_time": "2026-10-26T00:41:26.680Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 3,
+          "words": "rain falls the heavily soft",
+          "rt": 8173,
+          "response": {
+            "sentence": "The rain falls heavily"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 6,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 101969,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The rain falls heavily",
+          "onset_time": "2026-10-26T00:41:26.682Z",
+          "submit_time": "2026-10-26T00:41:34.855Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 4,
+          "words": "he coffee drinks hot green",
+          "rt": 8526,
+          "response": {
+            "sentence": "He drinks hot coffee"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 7,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 110498,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "He drinks hot coffee",
+          "onset_time": "2026-10-26T00:41:34.857Z",
+          "submit_time": "2026-10-26T00:41:43.384Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 5,
+          "words": "children the played outside tall",
+          "rt": 7874,
+          "response": {
+            "sentence": "The children played outside"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 8,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 118374,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The children played outside",
+          "onset_time": "2026-10-26T00:41:43.385Z",
+          "submit_time": "2026-10-26T00:41:51.260Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 6,
+          "words": "window open the was wide",
+          "rt": 10976,
+          "response": {
+            "sentence": "The window  was open "
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 9,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 129352,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The window  was open ",
+          "onset_time": "2026-10-26T00:41:51.261Z",
+          "submit_time": "2026-10-26T00:42:02.238Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 7,
+          "words": "we dinner early ate lamp",
+          "rt": 7079,
+          "response": {
+            "sentence": "We ate early dinner"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 10,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 136433,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "We ate early dinner",
+          "onset_time": "2026-10-26T00:42:02.240Z",
+          "submit_time": "2026-10-26T00:42:09.320Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 8,
+          "words": "birds sing every morning the",
+          "rt": 28564,
+          "response": {
+            "sentence": "Birds sing every morning"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 11,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 165000,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "Birds sing every morning",
+          "onset_time": "2026-10-26T00:42:09.321Z",
+          "submit_time": "2026-10-26T00:42:37.886Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 9,
+          "words": "train the arrived late stone",
+          "rt": 6283,
+          "response": {
+            "sentence": "The train arrived late"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 12,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 171285,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The train arrived late",
+          "onset_time": "2026-10-26T00:42:37.888Z",
+          "submit_time": "2026-10-26T00:42:44.171Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 10,
+          "words": "I a letter wrote paper",
+          "rt": 12303,
+          "response": {
+            "sentence": "I wrote a letter"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 13,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 183590,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "I wrote a letter",
+          "onset_time": "2026-10-26T00:42:44.173Z",
+          "submit_time": "2026-10-26T00:42:56.476Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 11,
+          "words": "garden the green grows slowly",
+          "rt": 12339,
+          "response": {
+            "sentence": "the garden grows sloly"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 14,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 195932,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "the garden grows sloly",
+          "onset_time": "2026-10-26T00:42:56.478Z",
+          "submit_time": "2026-10-26T00:43:08.818Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 12,
+          "words": "river flows the south toward",
+          "rt": 8052,
+          "response": {
+            "sentence": "the river flows south"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 15,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 203986,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "the river flows south",
+          "onset_time": "2026-10-26T00:43:08.820Z",
+          "submit_time": "2026-10-26T00:43:16.872Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 13,
+          "words": "he shoes new bought red",
+          "rt": 12599,
+          "response": {
+            "sentence": "he bought red shoes"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 16,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 216576,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "he bought red shoes",
+          "onset_time": "2026-10-26T00:43:16.873Z",
+          "submit_time": "2026-10-26T00:43:29.462Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 14,
+          "words": "lamp the bright is table",
+          "rt": 6388,
+          "response": {
+            "sentence": "the lamp is bright"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 17,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 222957,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "the lamp is bright",
+          "onset_time": "2026-10-26T00:43:29.464Z",
+          "submit_time": "2026-10-26T00:43:35.843Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 15,
+          "words": "they walked home the carefully",
+          "rt": 12778,
+          "response": {
+            "sentence": "they walked home carefully"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 18,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 235726,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "they walked home carefully",
+          "onset_time": "2026-10-26T00:43:35.844Z",
+          "submit_time": "2026-10-26T00:43:48.613Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 16,
+          "words": "soup is the hot cold",
+          "rt": 9808,
+          "response": {
+            "sentence": "the soup is cold"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 19,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 245533,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "the soup is cold",
+          "onset_time": "2026-10-26T00:43:48.614Z",
+          "submit_time": "2026-10-26T00:43:58.419Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 17,
+          "words": "she tall is very quietly",
+          "rt": 5114,
+          "response": {
+            "sentence": "she is very tall"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 20,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 250648,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "she is very tall",
+          "onset_time": "2026-10-26T00:43:58.421Z",
+          "submit_time": "2026-10-26T00:44:03.534Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 18,
+          "words": "baker the bread bakes fresh",
+          "rt": 6013,
+          "response": {
+            "sentence": "the baker bakes bread"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 21,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 256662,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "the baker bakes bread",
+          "onset_time": "2026-10-26T00:44:03.536Z",
+          "submit_time": "2026-10-26T00:44:09.548Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 19,
+          "words": "snow covered the hills wide",
+          "rt": 16960,
+          "response": {
+            "sentence": "snow covered the hills"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 22,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 273623,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "snow covered the hills",
+          "onset_time": "2026-10-26T00:44:09.550Z",
+          "submit_time": "2026-10-26T00:44:26.509Z"
+        },
+        {
+          "task": "sentence_formation",
+          "set_number": 20,
+          "words": "clock the ticks loudly wall",
+          "rt": 8881,
+          "response": {
+            "sentence": "The clock ticks loudly "
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 23,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 282506,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "declined": false,
+          "sentence": "The clock ticks loudly ",
+          "onset_time": "2026-10-26T00:44:26.511Z",
+          "submit_time": "2026-10-26T00:44:35.392Z"
+        },
+        {
+          "task": "evaluation_sheet",
+          "rows_shown": 10,
+          "own_row": 29,
+          "rt": 49603,
+          "response": {
+            "interesting": "10",
+            "enjoyable": "10",
+            "comments": "fun and engaging"
+          },
+          "trial_type": "survey-html-form",
+          "trial_index": 24,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 332109,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback",
+          "interesting": 10,
+          "enjoyable": 10,
+          "sheet_comment": "fun and engaging"
+        },
+        {
+          "task": "suspicion",
+          "rt": 50091,
+          "response": {
+            "suspicion_purpose": "study of how people come up with sentences with random words.",
+            "suspicion_strange": "no, it was easy and fun. nothing unusual. "
+          },
+          "trial_type": "survey",
+          "trial_index": 25,
+          "plugin_version": "4.0.0",
+          "time_elapsed": 382225,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback"
+        },
+        {
+          "task": "demographics",
+          "rt": 6788,
+          "response": {
+            "age": 47,
+            "gender": "Man",
+            "native_english": false
+          },
+          "trial_type": "survey",
+          "trial_index": 26,
+          "plugin_version": "4.0.0",
+          "time_elapsed": 389031,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback"
+        },
+        {
+          "task": "debrief",
+          "rt": 1672,
+          "stimulus": "\n      <div class=\"debrief\">\n        <h2>Thank you for your contribution to science!</h2>\n        <p>Previous research suggests that power has an effect on our relationships with other\n        people, including abstract concepts like conformity and creativity. We are interested in how\n        having power affects the way you respond to others’ diverging thoughts and opinions.</p>\n        <p>Today you completed a task that asked you to create short sentences out of a small selection of words. You then saw a sheet that showed you what fellow participants thought of the task. However you were given some incomplete information - we are not collecting pilot data for a psycholinguistic decision-making task. The opinions you saw were created for this study and did not come from fellow participants. This allowed us to examine how you responded to differing opinions under controlled conditions. We did not reveal the study’s true purpose\n        beforehand because knowing what we were investigating could have influenced your responses.</p>\n        <p>You will be paid at a rate of $8 per hour for your participation in this study, and you\n        will receive your payment within a week of completing the study. If you have any further\n        questions about this study, please contact\n        <a href=\"mailto:stanfordpsych251@gmail.com\">stanfordpsych251@gmail.com</a>.</p>\n        <p>Thanks again for your participation!</p>\n        <p class=\"debrief-finish\">Press the button to save your responses and finish.</p>\n      </div>",
+          "response": 0,
+          "trial_type": "html-button-response",
+          "trial_index": 27,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 390704,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 3,
+          "prime": "none",
+          "sheet": "feedback"
+        }
+      ],
+      "n_chunks": 27
+    },
+    {
+      "participant_id": "z4u4vKCKQkPyz5zG1mR1V9icrk82-5d2e7aa1",
+      "participant": {
+        "page_url": "https://psych251.github.io/galinsky2008/",
+        "run_id": "5d2e7aa1",
+        "template_version": "0.1.0",
+        "experiment_id": "galinsky2008-pilot-b",
+        "participant_id": "z4u4vKCKQkPyz5zG1mR1V9icrk82-5d2e7aa1",
+        "client_started_at": "2026-10-26T00:24:46.971Z",
+        "screen": {
+          "width": 1512,
+          "height": 982
+        },
+        "language": "en-US",
+        "completed": false,
+        "uid": "z4u4vKCKQkPyz5zG1mR1V9icrk82",
+        "viewport": {
+          "width": 1325,
+          "height": 773
+        },
+        "started_at": "2026-10-26T00:24:47.321Z",
+        "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Safari/605.1.15",
+        "device_supported": true,
+        "requires_keyboard": true,
+        "prime": "low_power",
+        "condition": 2,
+        "sheet": "feedback"
+      },
+      "trials": [],
+      "n_chunks": 0
+    },
+    {
+      "participant_id": "z4u4vKCKQkPyz5zG1mR1V9icrk82-815cec18",
+      "participant": {
+        "page_url": "https://psych251.github.io/galinsky2008/",
+        "run_id": "815cec18",
+        "template_version": "0.1.0",
+        "experiment_id": "galinsky2008-pilot-b",
+        "participant_id": "z4u4vKCKQkPyz5zG1mR1V9icrk82-815cec18",
+        "client_started_at": "2026-10-26T00:25:14.827Z",
+        "screen": {
+          "width": 1512,
+          "height": 982
+        },
+        "language": "en-US",
+        "completed": false,
+        "uid": "z4u4vKCKQkPyz5zG1mR1V9icrk82",
+        "viewport": {
+          "width": 1325,
+          "height": 773
+        },
+        "started_at": "2026-10-26T00:25:15.042Z",
+        "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Safari/605.1.15",
+        "device_supported": true,
+        "requires_keyboard": true,
+        "prime": "none",
+        "condition": 3,
+        "sheet": "feedback"
+      },
+      "trials": [],
+      "n_chunks": 0
+    },
+    {
+      "participant_id": "z4u4vKCKQkPyz5zG1mR1V9icrk82-86732787",
+      "participant": {
+        "page_url": "https://psych251.github.io/galinsky2008/",
+        "run_id": "86732787",
+        "template_version": "0.1.0",
+        "experiment_id": "galinsky2008-pilot-b",
+        "participant_id": "z4u4vKCKQkPyz5zG1mR1V9icrk82-86732787",
+        "client_started_at": "2026-10-26T00:36:51.244Z",
+        "screen": {
+          "width": 1512,
+          "height": 982
+        },
+        "language": "en-US",
+        "completed": false,
+        "uid": "z4u4vKCKQkPyz5zG1mR1V9icrk82",
+        "viewport": {
+          "width": 1325,
+          "height": 773
+        },
+        "started_at": "2026-10-26T00:36:51.627Z",
+        "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Safari/605.1.15",
+        "device_supported": true,
+        "requires_keyboard": true,
+        "prime": "low_power",
+        "condition": 2,
+        "sheet": "feedback"
+      },
+      "trials": [
+        {
+          "task": "consent",
+          "rt": 7364,
+          "stimulus": "\n      <div class=\"consent\">\n        <h2>Consent</h2>\n        <p>By answering the following questions, you are participating in a study being performed by\n        cognitive scientists in the Stanford Department of Psychology. If you have questions about\n        this research, please contact us at <a href=\"mailto:stanfordpsych251@gmail.com\">stanfordpsych251@gmail.com</a>.\n        You must be at least 18 years old to participate. Your participation in this research is\n        voluntary. You may decline to answer any or all of the following questions. You may decline\n        further participation, at any time, without adverse consequences. Your anonymity is assured;\n        the researchers who have requested your participation will not receive any personal\n        information about you.</p>\n      </div>",
+          "response": 0,
+          "trial_type": "html-button-response",
+          "trial_index": 0,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 7375,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "consented": true
+        },
+        {
+          "task": "welcome",
+          "view_history": [
+            {
+              "page_index": 0,
+              "viewing_time": 1995
+            }
+          ],
+          "rt": 1995,
+          "trial_type": "instructions",
+          "trial_index": 1,
+          "plugin_version": "2.1.0",
+          "time_elapsed": 9372,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback"
+        },
+        {
+          "task": "power_prime",
+          "rt": 6567,
+          "trial_type": "survey",
+          "trial_index": 2,
+          "plugin_version": "4.0.0",
+          "time_elapsed": 15984,
+          "experiment_id": "galinsky2008-pilot-b",
+          "condition": 2,
+          "prime": "low_power",
+          "sheet": "feedback",
+          "declined": true,
+          "essay_chars": 0,
+          "response": {
+            "essay_declined": true
+          }
+        }
+      ],
+      "n_chunks": 3
+    }
+  ],
+  "errors": []
+}
