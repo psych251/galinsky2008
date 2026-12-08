@@ -1314,7 +1314,7 @@ tibble(
 
 Phase 2’s rescue did not recover the original effect. The direction of the effect was opposite of the original study, but the same as phase 1. It was not significant. 
 
-See the Key Statistics table and \@fig-phase2 for more information. 
+See the Key Statistics table and @fig-phase2 for more information. 
 
 ### Commentary
 
@@ -1322,7 +1322,7 @@ The difference in scores from the high and low power groups in the original stud
 
 Based on the power analysis, I expected the Phase 2 confidence interval to have a margin of about ±0.61. The observed margin was ±0.47, 95% CI \[-0.05, 0.88\] (the observed margin in phase 1 was ± 0.74, 95% CI \[-0.14, 1.35\]).Two factors help to explain this: the larger sample and decreased spread in scores.  The phase 2 sample  was 145 analyzed vs 124 planned (compared to 85 analyzed in Phase 1).
 
-Additionally, the plan in phase 2 assumed an SD of approximately 1.71. The observed SD for this phase was 1.42. This SD was estimated from phase 1, and two very low scores in the low-power condition stretched the SD for this phase (phase 1 low-power SD was 2.11, and if the extreme scores are excluded from the low-power condition, it pushes the SD down to 1.47). The plan assumed more spread than phase 2 actually had, and the CI came out to be narrower than planned. As a result, the range of plausible effects is tighter (and points in the same direction as phase 1), which makes it clearer that the original effect is not consistent with the data from the replication attempts. See \@tbl-spread and \@tbl-precision for more information. 
+Additionally, the plan in phase 2 assumed an SD of approximately 1.71. The observed SD for this phase was 1.42. This SD was estimated from phase 1, and two very low scores in the low-power condition stretched the SD for this phase (phase 1 low-power SD was 2.11, and if the extreme scores are excluded from the low-power condition, it pushes the SD down to 1.47). The plan assumed more spread than phase 2 actually had, and the CI came out to be narrower than planned. As a result, the range of plausible effects is tighter (and points in the same direction as phase 1), which makes it clearer that the original effect is not consistent with the data from the replication attempts. See @tbl-spread and @tbl-precision for more information. 
 
 Results from the manipulation check (high 3.46, low 3.05, p= .059) suggest that the power prime likely did not make online participants feel much more powerful. The funnel debrief results suggested that participants' belief in the bogus evaluation was moderate (avg of 3.2) and equal across conditions. Because belief was similar across both groups, it cannot explain why the high and low power groups did not differ- which points to a weak prime as a potential contributor.  In sum, addressing these aspects of the study did not help recover the effect. 
 
@@ -1330,8 +1330,7 @@ There were several limitations of these replication attempts. Firstly, the onlin
 
 Overall, both phases of the replication attempt offer no support for an effect as large as the original experiment’s with this procedure across two samples. It should be noted that this replication attempt tested the procedure, not the theory. With a weak online prime, the idea that power reduces the influence of your peers could still be true.
 
-\
-\
+
 
 # Data and code availability
 
